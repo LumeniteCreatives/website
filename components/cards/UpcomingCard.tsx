@@ -90,17 +90,23 @@ export function UpcomingCard() {
     >
       <div className="relative flex flex-col px-6 py-12 md:px-16 md:py-16 lg:pb-24">
         <div className="mb-6 font-body text-sm uppercase tracking-[0.15em] md:mb-16 lg:mb-28">
-          Coming soon
+          Up next
         </div>
 
         <h2 className="font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.07em]">
-          <span className="font-bold">More film-a-thons</span>
+          <span className="font-bold">Lumenite Encore,</span>
           <br />
-          <span>coming soon</span>
+          <span>6&ndash;7 Feb 2027.</span>
         </h2>
 
         <p className="mt-10 max-w-xl font-body text-lg leading-relaxed md:text-xl">
-          We&rsquo;re planning the next one. Follow us to hear the dates first.
+          Expression of interest open at:{" "}
+          <Link
+            href="/encore"
+            className="font-bold underline decoration-[var(--lc-accent)] underline-offset-4 transition-colors hover:text-[var(--lc-mint)]"
+          >
+            lumenitecreatives.org/encore
+          </Link>
         </p>
 
         <section
