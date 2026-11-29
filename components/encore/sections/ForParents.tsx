@@ -1,22 +1,38 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { LumeniteButton } from "@/components/brand/LumeniteButton";
 import { SectionHeading } from "@/components/brand/SectionHeading";
+import { EMAIL } from "@/components/encore/links";
 
-const PARENT_INFO = [
+const PARENT_INFO: [string, ReactNode][] = [
   [
-    "Supervised all weekend",
-    "Venue supervisors, 18+ volunteers and mentors are on site both days. All adult mentors hold a valid NSW Working With Children Check.",
+    "Adult Supervision",
+    "SAE University Venue Managers, Lecturers, 18+ volunteers and university mentors will be supervising on site both days. All adults present at the event hold valid NSW Working With Children Check Certificates.",
   ],
   [
-    "Times",
-    "9am to 6pm, Saturday 6 and Sunday 7 February, at SAE University College, Sydney.",
+    "Event Timing",
+    "The event will be running from 9am to 6pm, Saturday 6 and Sunday 7 February. The final schedule is TBC.",
   ],
-  ["Completely free", "Food, workshops, mentors and prizes are all included."],
   [
-    "Filming and photos",
-    "Teams film at SAE, or off-site only with a waiver signed by a parent. Anyone who'd rather not be filmed can tell any staff member.",
+    "Completely free",
+    "Food, workshops, mentors and prizes are all included."
   ],
-] as const;
+  [
+    "Venue and Location",
+    <>
+      Teams will film at SAE University College, or off-site with parental
+      consent. Anyone who&apos;d rather not be filmed can tell any staff
+      member or email us at{" "}
+      <a
+        href={`mailto:${EMAIL}`}
+        className="font-bold underline decoration-[var(--lm-cyan)] decoration-2 underline-offset-4"
+      >
+        {EMAIL}
+      </a>
+      .
+    </>,
+  ],
+];
 
 export function ForParents() {
   return (
