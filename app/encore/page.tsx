@@ -29,7 +29,7 @@ export default function EncorePage() {
         <About />
         <LastFilmathon />
         <ForParents />
-        <Schedule />
+        {/* <Schedule /> */}
         <Sponsors />
         <Faq />
         <ClosingCta />
