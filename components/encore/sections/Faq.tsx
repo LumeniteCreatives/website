@@ -41,10 +41,10 @@ export function Faq() {
       <div className="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-[1fr_2fr]">
         <div>
           <SectionHeading>FAQ</SectionHeading>
-          <div className="relative mb-6 aspect-[4/3] max-w-xs overflow-hidden rounded-2xl border-[6px] border-[var(--lm-cyan)]">
+          <div className="relative mb-6 aspect-[3/4] max-w-xs overflow-hidden rounded-2xl border-[6px] border-[var(--lm-cyan)]">
             <Image
-              src="/assets/cards/genesis/IMG_5868.jpg"
-              alt="Participants at Limelight Genesis"
+              src="/assets/encore/faq.jpg"
+              alt="A participant filming with a camera"
               fill
               sizes="320px"
               className="object-cover"
