@@ -10,7 +10,7 @@ import { scrollToCard } from "@/lib/scrollToCard";
 const links = [
   { label: "ABOUT", href: "#about" },
   { label: "GENESIS", href: "#timeline" },
-  { label: "SPONSORS", href: "#sponsors" },
+  // { label: "SPONSORS", href: "#sponsors" },
   { label: "FAQ", href: "#faq" },
   { label: "UPCOMING", href: "#upcoming" },
   { label: "TEAM", href: "#team" },

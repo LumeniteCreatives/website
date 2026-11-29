@@ -7,7 +7,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 import { AboutCard } from "./cards/AboutCard";
 import { TimelineCard } from "./cards/RecapCard";
-import { SponsorsCard } from "./cards/SponsorsCard";
+// import { SponsorsCard } from "./cards/SponsorsCard";
 import { FAQCard } from "./cards/FAQCard";
 import { UpcomingCard } from "./cards/UpcomingCard";
 import { TeamCard } from "./cards/TeamCard";
@@ -19,10 +19,10 @@ gsap.registerPlugin(ScrollTrigger);
 const cards = [
   { id: "about", number: "01", content: <AboutCard /> },
   { id: "timeline", number: "02", content: <TimelineCard /> },
-  { id: "sponsors", number: "03", content: <SponsorsCard /> },
-  { id: "faq", number: "04", content: <FAQCard /> },
-  { id: "upcoming", number: "05", content: <UpcomingCard /> },
-  { id: "team", number: "06", content: <TeamCard /> },
+  // { id: "sponsors", number: "03", content: <SponsorsCard /> },
+  { id: "faq", number: "03", content: <FAQCard /> },
+  { id: "upcoming", number: "04", content: <UpcomingCard /> },
+  { id: "team", number: "05", content: <TeamCard /> },
 ];
 
 // how much extra scroll distance a card gets to sit fully visible
