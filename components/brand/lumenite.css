@@ -1,0 +1,58 @@
+.lumenite {
+  --lm-cyan: #74dfeb; /* highlighter for interactive elements */
+  --lm-cream: #f6efe5; /* main bg text on dark */
+  --lm-navy: #060f16; /* text col dark bg */
+  --lm-navy-soft: #1d2a48; /* header/dark panels */
+  --lm-teal: #95d5d3; /* supporting bg */
+  --lm-green: #33cb66; /* accent col, focus words */
+  --lm-white: #ffffff;
+
+  background: var(--lm-cream);
+  color: var(--lm-navy);
+  font-family: var(--font-lumenite-body), system-ui, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.lumenite .lm-title {
+  font-family: var(--font-lumenite-title), var(--font-lumenite-subtitle), serif;
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+}
+
+.lumenite .lm-subtitle {
+  font-family: var(--font-lumenite-subtitle), serif;
+}
+
+.lm-sprockets {
+  background: var(--lm-cream);
+  -webkit-mask: repeating-linear-gradient(
+    to right,
+    #000 0 22px,
+    transparent 22px 44px
+  );
+  mask: repeating-linear-gradient(to right, #000 0 22px, transparent 22px 44px);
+}
+
+.lm-sprockets-y {
+  background: var(--lm-cream);
+  -webkit-mask: repeating-linear-gradient(
+    to bottom,
+    #000 0 22px,
+    transparent 22px 44px
+  );
+  mask: repeating-linear-gradient(
+    to bottom,
+    #000 0 22px,
+    transparent 22px 44px
+  );
+}
+
+.lumenite details > summary {
+  list-style: none;
+}
+.lumenite details > summary::-webkit-details-marker {
+  display: none;
+}
+.lumenite details[open] .lm-faq-icon {
+  transform: rotate(45deg);
+}
