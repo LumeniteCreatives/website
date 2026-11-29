@@ -1,6 +1,5 @@
-import { LumeniteButton } from "@/components/brand/LumeniteButton";
 import { Divider } from "@/components/brand/Divider";
-import { SPONSOR_HREF, PROSPECTUS_HREF } from "@/components/encore/links";
+import { SponsorButton } from "@/components/encore/SponsorButton";
 
 export function Sponsors() {
   return (
@@ -20,17 +19,15 @@ export function Sponsors() {
               weekend, and get seen by them and our community.
             </p>
           </div>
-          <LumeniteButton href={SPONSOR_HREF}>
-            Become a sponsor →
-          </LumeniteButton>
+          <SponsorButton>Become a sponsor →</SponsorButton>
         </div>
 
-        <a
-          href={SPONSOR_HREF}
-          className="lm-subtitle mb-4 flex h-40 items-center justify-center rounded-xl border-2 border-dashed border-[var(--lm-navy)]/40 text-3xl transition-colors hover:border-[var(--lm-cyan)] hover:bg-[var(--lm-cyan)]/10"
+        <SponsorButton
+          unstyled
+          className="lm-subtitle mb-4 flex h-40 w-full cursor-pointer items-center justify-center rounded-xl border-2 border-dashed border-[var(--lm-navy)]/40 text-3xl transition-colors hover:border-[var(--lm-cyan)] hover:bg-[var(--lm-cyan)]/10"
         >
           Your logo here?
-        </a>
+        </SponsorButton>
         <div
           className="mb-4 grid grid-cols-2 gap-4 md:grid-cols-4"
           aria-hidden="true"
@@ -67,9 +64,7 @@ export function Sponsors() {
               one document. Ask for a copy and our sponsorship team will send it
               over with a personal note.
             </p>
-            <LumeniteButton href={PROSPECTUS_HREF} tone="dark">
-              Request the prospectus →
-            </LumeniteButton>
+            <SponsorButton tone="dark">Request the prospectus →</SponsorButton>
           </div>
         </div>
       </div>

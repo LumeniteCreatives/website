@@ -2,11 +2,8 @@ import { Countdown } from "@/components/encore/Countdown";
 import { LumeniteButton } from "@/components/brand/LumeniteButton";
 import { Tag } from "@/components/brand/Tag";
 import { Polaroid } from "@/components/brand/Polaroid";
-import {
-  RSVP_HREF,
-  MENTOR_HREF,
-  SPONSOR_HREF,
-} from "@/components/encore/links";
+import { SponsorButton } from "@/components/encore/SponsorButton";
+import { RSVP_HREF, MENTOR_HREF } from "@/components/encore/links";
 
 export function EncoreHero() {
   return (
@@ -38,13 +35,9 @@ export function EncoreHero() {
               Become a Mentor
             </LumeniteButton>
           </div>
-          <LumeniteButton
-            href={SPONSOR_HREF}
-            variant="tertiary"
-            className="self-start"
-          >
+          <SponsorButton variant="tertiary" className="self-start">
             Interested in sponsoring?
-          </LumeniteButton>
+          </SponsorButton>
 
           <Countdown />
         </div>
