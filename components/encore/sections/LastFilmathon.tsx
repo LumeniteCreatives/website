@@ -52,7 +52,7 @@ export function LastFilmathon() {
         </a>
 
         <div className="mt-6 flex justify-end">
-          <LumeniteButton href={YOUTUBE} tone="dark" variant="tertiary">
+          <LumeniteButton href="/#timeline" tone="dark" variant="tertiary">
             See all the Genesis films →
           </LumeniteButton>
         </div>
