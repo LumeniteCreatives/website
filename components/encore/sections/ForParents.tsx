@@ -41,11 +41,11 @@ export function ForParents() {
         </div>
 
         <div>
-          <dl className="grid gap-4 sm:grid-cols-2">
+          <dl className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
             {PARENT_INFO.map(([term, desc]) => (
               <div
                 key={term}
-                className="rounded-xl border-l-4 border-[var(--lm-green)] bg-[var(--lm-white)] p-6"
+                className="border-t border-[var(--lm-navy)]/20 pt-4"
               >
                 <dt className="mb-2 font-bold">{term}</dt>
                 <dd className="text-sm leading-relaxed text-[var(--lm-navy)]/80">
