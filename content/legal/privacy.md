@@ -118,4 +118,4 @@ We may update this Privacy Policy from time to time to reflect changes to our pr
 
 If you have questions about this Privacy Policy, want to exercise a privacy right, or have concerns about how we handle your information, please get in touch with us through our privacy contact form.
 
-Privacy contact form: [https://limelightcreatives.fillout.com/t/gaGhCkKMJous](https://limelightcreatives.fillout.com/t/gaGhCkKMJous)
+Privacy contact form: [https://lumenitecreatives.fillout.com/t/gaGhCkKMJous](https://lumenitecreatives.fillout.com/t/gaGhCkKMJous)
