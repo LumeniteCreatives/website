@@ -17,9 +17,9 @@ export function Sponsors() {
             </h2>
             <Divider className="mt-4 w-48" />
             <p className="mt-6">
-              Encore is free for every teenager who comes, and our sponsors make
-              that possible. Back 200+ young filmmakers aged 13–18 for one
-              weekend, and get seen by them and our community.
+              Encore is free for every teenager who participates, and our
+              sponsors make that possible! Back 200+ young filmmakers for one
+              weekend, and receive recognition from them at our event.
             </p>
           </div>
           <SponsorButton>Become a sponsor →</SponsorButton>
@@ -54,7 +54,7 @@ export function Sponsors() {
           ))}
         </div>
 
-        <div className="mt-12 flex flex-col items-center gap-8 rounded-2xl bg-[var(--lm-navy)] p-8 text-[var(--lm-cream)] md:flex-row">
+        {/* <div className="mt-12 flex flex-col items-center gap-8 rounded-2xl bg-[var(--lm-navy)] p-8 text-[var(--lm-cream)] md:flex-row">
           <div className="lm-subtitle flex aspect-[3/4] w-36 shrink-0 -rotate-6 items-center justify-center rounded-md border-4 border-[var(--lm-cyan)] bg-[var(--lm-cream)] p-4 text-center text-lg text-[var(--lm-navy)]">
             Encore prospectus
           </div>
@@ -69,7 +69,7 @@ export function Sponsors() {
             </p>
             <SponsorButton tone="dark">Request the prospectus →</SponsorButton>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );
