@@ -46,7 +46,11 @@ export function EncoreHero() {
             <LumeniteButton href={RSVP_HREF}>
               Register interest →
             </LumeniteButton>
-            <LumeniteButton href={MENTOR_HREF} variant="secondary">
+            <LumeniteButton
+              href={MENTOR_HREF}
+              variant="secondary"
+              className="bg-[var(--lm-white)]"
+            >
               Become a Mentor
             </LumeniteButton>
           </div>
