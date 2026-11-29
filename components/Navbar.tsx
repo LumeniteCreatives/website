@@ -102,8 +102,11 @@ export default function Navbar() {
           </div>
         )}
 
-        <Button href="#apply" variant="secondary">
+        {/* <Button href="#apply" variant="secondary">
           JOIN THE TEAM {">"}
+        </Button> */}
+        <Button href="/encore" variant="secondary">
+          REGISTER FOR ENCORE {">"}
         </Button>
       </nav>
     </header>
