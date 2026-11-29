@@ -6,7 +6,7 @@ import { HowItWorks } from "@/components/encore/sections/HowItWorks";
 import { About } from "@/components/encore/sections/About";
 import { LastFilmathon } from "@/components/encore/sections/LastFilmathon";
 import { ForParents } from "@/components/encore/sections/ForParents";
-import { Schedule } from "@/components/encore/sections/Schedule";
+// import { Schedule } from "@/components/encore/sections/Schedule";
 import { Sponsors } from "@/components/encore/sections/Sponsors";
 import { Faq } from "@/components/encore/sections/Faq";
 import { Contact } from "@/components/encore/sections/Contact";

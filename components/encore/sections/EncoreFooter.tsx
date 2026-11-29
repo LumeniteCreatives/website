@@ -85,11 +85,11 @@ export function EncoreFooter() {
                 For parents
               </a>
             </li>
-            <li>
+            {/* <li>
               <a href="#schedule" className={linkClass}>
                 Schedule
               </a>
-            </li>
+            </li> */}
             <li>
               <a href="#faq" className={linkClass}>
                 FAQ
