@@ -1,6 +1,7 @@
 "use client";
 
 import { SponsorModal } from "@/components/SponsorModal";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Button } from "@/components/Button";
@@ -258,13 +259,13 @@ export function Hero() {
       /> */}
 
       <div className="mx-auto mt-8 relative z-10 flex min-h-dvh max-w-7xl flex-col items-center justify-center px-6 text-center pointer-events-none">
-        <a
-          href="#timeline"
+        <Link
+          href="/encore"
           className="pointer-events-auto mb-8 inline-flex items-center gap-2 rounded-full  px-5 py-2 text-md font-body font-semibold backdrop-blur-sm transition hover:bg-white/10"
         >
-          Limelight GENESIS wrapped, Oct 24-25. See the recap
+          Lumenite Encore, 6&ndash;7 Feb 2027. Register interest
           <span aria-hidden="true">&gt;</span>
-        </a>
+        </Link>
 
         <div className="relative">
           <h1 className="max-w-5xl text-[3.5rem] md:text-[clamp(3.75rem,6rem,10rem)] font-display leading-[0.8] tracking-[-0.06em] md:tracking-[-0.08em]">
