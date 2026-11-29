@@ -1,127 +1,169 @@
 import Image from "next/image";
 import Link from "next/link";
-import { LumeniteButton } from "@/components/brand/LumeniteButton";
-import { Divider } from "@/components/brand/Divider";
-import { EMAIL, YOUTUBE, INSTAGRAM, TIKTOK } from "@/components/encore/links";
+import type { ReactNode } from "react";
+import { SponsorButton } from "@/components/encore/SponsorButton";
+import {
+  EMAIL,
+  INSTAGRAM,
+  MENTOR_HREF,
+  RSVP_HREF,
+  TIKTOK,
+  YOUTUBE,
+} from "@/components/encore/links";
+
+const linkClass =
+  "text-[var(--lm-cream)] transition-colors hover:text-[var(--lm-cyan)]";
+
+const SOCIALS = [
+  { label: "IG", name: "Instagram", href: INSTAGRAM },
+  { label: "TT", name: "TikTok", href: TIKTOK },
+  { label: "YT", name: "YouTube", href: YOUTUBE },
+];
+
+function Column({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <div>
+      <h2 className="mb-4 text-sm font-bold text-[var(--lm-cream)]/60">
+        {title}
+      </h2>
+      <ul className="flex flex-col gap-2.5 text-sm">{children}</ul>
+    </div>
+  );
+}
 
 export function EncoreFooter() {
   return (
-    <footer className="bg-[var(--lm-navy)] px-6 pb-8 pt-20 text-[var(--lm-cream)]">
-      <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
-        <Image
-          src="/branding/logo.svg"
-          alt=""
-          width={56}
-          height={56}
-          className="mb-4 h-14 w-14 invert"
-        />
-        <p className="lm-title text-4xl">
-          Lumenite <span className="text-[var(--lm-green)]">Encore</span>
-        </p>
-        <p className="mt-2 text-sm text-[var(--lm-cream)]/70">
-          Built by teenagers, for teenagers.
-        </p>
-        <Divider className="mt-6 w-40" />
+    <footer className="bg-[var(--lm-navy)] px-6 pb-8 pt-16 text-[var(--lm-cream)]">
+      <div className="mx-auto max-w-6xl">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
+          {/* Logo, date, place and socials */}
+          <div>
+            <div className="flex items-center gap-4">
+              {/* todo: use Lumenite logo when ready */}
+              <Image
+                src="/branding/logo.svg"
+                alt=""
+                width={48}
+                height={48}
+                className="h-12 w-12 invert"
+              />
+              <p className="lm-subtitle text-2xl">Lumenite Encore</p>
+            </div>
+            <p className="mt-5 text-sm leading-relaxed text-[var(--lm-cream)]/80">
+              6 and 7 February 2027
+              <br />
+              SAE University College, Sydney
+            </p>
+            <ul className="mt-6 flex gap-3">
+              {SOCIALS.map((s) => (
+                <li key={s.name}>
+                  <a
+                    href={s.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={s.name}
+                    className="flex h-10 w-10 items-center justify-center rounded-md border border-[var(--lm-cream)]/40 text-xs font-bold transition-colors hover:border-[var(--lm-cyan)] hover:text-[var(--lm-cyan)]"
+                  >
+                    {s.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <Column title="Event details">
+            <li>
+              <a href="#how-it-works" className={linkClass}>
+                How it works
+              </a>
+            </li>
+            <li>
+              <a href="#parents" className={linkClass}>
+                For parents
+              </a>
+            </li>
+            <li>
+              <a href="#schedule" className={linkClass}>
+                Schedule
+              </a>
+            </li>
+            <li>
+              <a href="#faq" className={linkClass}>
+                FAQ
+              </a>
+            </li>
+          </Column>
 
-        <dl className="mt-12 grid grid-cols-[auto_1fr] gap-x-8 gap-y-5 text-left text-sm">
-          <dt className="pt-0.5 text-right text-xs font-bold tracking-[0.2em] text-[var(--lm-cyan)]">
-            PRESENTED BY
-          </dt>
-          <dd>Lumenite Creatives</dd>
-          <dt className="pt-0.5 text-right text-xs font-bold tracking-[0.2em] text-[var(--lm-cyan)]">
-            FILMED AT
-          </dt>
-          <dd>
-            SAE University College, Sydney
-            <br />
-            6–7 February 2027
-          </dd>
-          <dt className="pt-0.5 text-right text-xs font-bold tracking-[0.2em] text-[var(--lm-cyan)]">
-            STARRING
-          </dt>
-          <dd className="lm-subtitle text-lg text-[var(--lm-green)]">You</dd>
-          <dt className="pt-0.5 text-right text-xs font-bold tracking-[0.2em] text-[var(--lm-cyan)]">
-            CONTACT
-          </dt>
-          <dd>
-            <a
-              href={`mailto:${EMAIL}`}
-              className="underline underline-offset-4 hover:text-[var(--lm-cyan)]"
-            >
-              {EMAIL}
-            </a>
-          </dd>
-          <dt className="pt-0.5 text-right text-xs font-bold tracking-[0.2em] text-[var(--lm-cyan)]">
-            FOLLOW
-          </dt>
-          <dd className="flex flex-col gap-1">
-            <a
-              href={INSTAGRAM}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-4 hover:text-[var(--lm-cyan)]"
-            >
-              Instagram @_lumenitecreatives
-            </a>
-            <a
-              href={TIKTOK}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-4 hover:text-[var(--lm-cyan)]"
-            >
-              TikTok @_limelightcreatives
-            </a>
-            <a
-              href={YOUTUBE}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-4 hover:text-[var(--lm-cyan)]"
-            >
-              YouTube @LumeniteCreatives
-            </a>
-          </dd>
-          <dt className="pt-0.5 text-right text-xs font-bold tracking-[0.2em] text-[var(--lm-cyan)]">
-            THE FINE PRINT
-          </dt>
-          <dd className="flex flex-col gap-1">
-            <Link
-              href="/code-of-conduct"
-              className="underline underline-offset-4 hover:text-[var(--lm-cyan)]"
-            >
-              Code of Conduct
-            </Link>
-            <Link
-              href="/safeguarding-policy"
-              className="underline underline-offset-4 hover:text-[var(--lm-cyan)]"
-            >
-              Safeguarding Policy
-            </Link>
-            <Link
-              href="/privacy"
-              className="underline underline-offset-4 hover:text-[var(--lm-cyan)]"
-            >
-              Privacy Policy
-            </Link>
-          </dd>
-        </dl>
+          <Column title="Get involved">
+            <li>
+              <a
+                href={RSVP_HREF}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={linkClass}
+              >
+                Register interest
+              </a>
+            </li>
+            <li>
+              <a
+                href={MENTOR_HREF}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={linkClass}
+              >
+                Become a mentor
+              </a>
+            </li>
+            <li>
+              <SponsorButton
+                unstyled
+                className={`${linkClass} cursor-pointer text-left`}
+              >
+                Sponsor Encore
+              </SponsorButton>
+            </li>
+            <li>
+              <a href={`mailto:${EMAIL}`} className={`${linkClass} break-all`}>
+                {EMAIL}
+              </a>
+            </li>
+          </Column>
 
-        <LumeniteButton
-          href="#top"
-          tone="dark"
-          variant="secondary"
-          className="mt-12"
-        >
-          Back to top ↑
-        </LumeniteButton>
-      </div>
+          <Column title="Information">
+            <li>
+              <Link href="/code-of-conduct" className={linkClass}>
+                Code of Conduct
+              </Link>
+            </li>
+            <li>
+              <Link href="/safeguarding-policy" className={linkClass}>
+                Safeguarding
+              </Link>
+            </li>
+            <li>
+              <Link href="/privacy" className={linkClass}>
+                Privacy
+              </Link>
+            </li>
+          </Column>
+        </div>
 
-      <div className="mx-auto mt-16 flex max-w-7xl flex-col gap-4 border-t border-[var(--lm-cream)]/15 pt-6 text-xs text-[var(--lm-cream)]/60 md:flex-row md:justify-between">
-        <p className="max-w-2xl">
-          Lumenite Creatives acknowledges the Gadigal people of the Eora Nation,
-          the Traditional Custodians of the land we create on, and pays respect
-          to Elders past and present.
-        </p>
-        <p>© 2026 Lumenite Creatives</p>
+        <div className="mt-14 flex flex-col gap-4 border-t border-[var(--lm-cream)]/15 pt-6 text-xs text-[var(--lm-cream)]/60 md:flex-row md:items-start md:justify-between">
+          <p className="max-w-2xl">
+            Lumenite Creatives acknowledges the Gadigal people of the Eora
+            Nation, the Traditional Custodians of the land we create on, and
+            pays respect to Elders past and present.
+          </p>
+          <p className="flex shrink-0 gap-4">
+            <span>© 2026 Lumenite Creatives</span>
+            <a
+              href="#top"
+              className="transition-colors hover:text-[var(--lm-cyan)]"
+            >
+              Back to top ↑
+            </a>
+          </p>
+        </div>
       </div>
     </footer>
   );
