@@ -258,6 +258,6 @@ Reports are treated confidentially and anonymously, and are shared only with tho
 
 | Role | Name | Email | Phone |
 | --- | --- | --- | --- |
-| Safeguarding Officer | Hammad Khawaja | hammadk@lumenitecreatives.org | +61 478 386 668 |
+| Safeguarding Officer | Hammaad Khawaja | hammaadk@lumenitecreatives.org | +61 478 386 668 |
 | Deputy Safeguarding Officer | Ontik Reza | ontikr@lumenitecreatives.org | +61 493 686 190 |
 | Emergency Services | -- | -- | 000 |
