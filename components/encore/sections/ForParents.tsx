@@ -35,8 +35,7 @@ export function ForParents() {
             Lumenite is run by teenagers, with adults supervising the whole
             weekend.
           </p>
-          {/* todo: add in parents guide */}
-          <LumeniteButton href="/safeguarding-policy">
+          <LumeniteButton href="/policies/Lumenite Encore Parents Guide.pdf">
             Read the parents&apos; guide →
           </LumeniteButton>
         </div>

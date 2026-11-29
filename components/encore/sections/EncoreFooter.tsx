@@ -125,6 +125,11 @@ export function EncoreFooter() {
 
           <Column title="Information">
             <li>
+              <Link href="/terms-of-service" className={linkClass}>
+                Terms of Service
+              </Link>
+            </li>
+            <li>
               <Link href="/code-of-conduct" className={linkClass}>
                 Code of Conduct
               </Link>
