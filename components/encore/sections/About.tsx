@@ -3,7 +3,10 @@ import { SectionHeading } from "@/components/brand/SectionHeading";
 
 export function About() {
   return (
-    <section id="about" className="scroll-mt-20 py-20">
+    <section
+      id="about"
+      className="scroll-mt-20 bg-[var(--lm-cream)] py-20"
+    >
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 md:grid-cols-[1.4fr_1fr]">
         <div>
           <SectionHeading>

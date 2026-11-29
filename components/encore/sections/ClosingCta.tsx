@@ -4,7 +4,7 @@ import { RSVP_HREF, MENTOR_HREF } from "@/components/encore/links";
 
 export function ClosingCta() {
   return (
-    <section className="py-20">
+    <section className="bg-[var(--lm-white)] py-20">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 md:grid-cols-[1.3fr_1fr]">
         <div className="rotate-[-2deg] rounded-xl bg-[var(--lm-navy)] py-3">
           <Sprockets />

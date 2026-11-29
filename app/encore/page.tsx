@@ -32,8 +32,8 @@ export default function EncorePage() {
         <Schedule />
         <Sponsors />
         <Faq />
-        <Contact />
         <ClosingCta />
+        <Contact />
       </main>
       <EncoreFooter />
     </LumeniteTheme>

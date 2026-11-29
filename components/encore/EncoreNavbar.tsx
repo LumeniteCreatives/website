@@ -45,7 +45,7 @@ export function EncoreNavbar() {
     >
       <nav
         aria-label="Main"
-        className="relative mx-auto flex max-w-7xl items-center justify-between rounded-sm border border-[var(--lm-navy)]/15 bg-[var(--lm-cream)] px-2 py-2 md:px-3"
+        className="relative mx-auto flex max-w-7xl items-center justify-between rounded-sm border border-[var(--lm-navy)]/15 bg-[var(--lm-white)] px-2 py-2 md:px-3"
       >
         {/* todo: use Lumenite logo when ready */}
         <Link href="/" aria-label="Go to home">

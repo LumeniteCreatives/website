@@ -3,7 +3,10 @@ import { SponsorButton } from "@/components/encore/SponsorButton";
 
 export function Sponsors() {
   return (
-    <section id="sponsors" className="scroll-mt-20 py-20">
+    <section
+      id="sponsors"
+      className="scroll-mt-20 bg-[var(--lm-white)] py-20"
+    >
       <div className="mx-auto max-w-7xl px-6">
         <div className="mb-10 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">

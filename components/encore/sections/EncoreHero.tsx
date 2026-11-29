@@ -7,7 +7,7 @@ import { RSVP_HREF, MENTOR_HREF } from "@/components/encore/links";
 
 export function EncoreHero() {
   return (
-    <section className="relative overflow-hidden">
+    <section className="lm-dots relative overflow-hidden bg-[var(--lm-white)]">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 pb-16 pt-32 md:grid-cols-[1.2fr_1fr] md:pb-24 md:pt-40">
         <div className="flex min-w-0 flex-col gap-6">
           <div className="flex flex-wrap gap-2">

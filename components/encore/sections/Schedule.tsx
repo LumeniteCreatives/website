@@ -4,7 +4,10 @@ import { INSTAGRAM } from "@/components/encore/links";
 
 export function Schedule() {
   return (
-    <section id="schedule" className="scroll-mt-20 bg-[var(--lm-teal)] py-20">
+    <section
+      id="schedule"
+      className="scroll-mt-20 bg-[var(--lm-cream)] py-20"
+    >
       <div className="mx-auto grid max-w-7xl items-start gap-10 px-6 lg:grid-cols-[1fr_2fr]">
         <div>
           <SectionHeading>Schedule</SectionHeading>
@@ -21,7 +24,7 @@ export function Schedule() {
           {["Saturday 6 Feb", "Sunday 7 Feb"].map((day) => (
             <div
               key={day}
-              className="rounded-xl bg-[var(--lm-cream)] p-6"
+              className="rounded-xl bg-[var(--lm-white)] p-6"
               aria-hidden="true"
             >
               <p className="lm-subtitle mb-6 text-2xl">{day}</p>

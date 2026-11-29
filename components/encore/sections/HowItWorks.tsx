@@ -41,7 +41,7 @@ export function HowItWorks() {
   return (
     <section
       id="how-it-works"
-      className="scroll-mt-20 overflow-x-clip bg-[var(--lm-cream-light)] py-20"
+      className="scroll-mt-20 overflow-x-clip bg-[var(--lm-white)] py-20"
     >
       <FilmStrip
         header={

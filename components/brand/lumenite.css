@@ -5,7 +5,7 @@
   --lm-navy-soft: #1d2a48; /* header/dark panels */
   --lm-teal: #95d5d3; /* supporting bg */
   --lm-green: #33cb66; /* accent col, focus words */
-  --lm-white: #ffffff;
+  --lm-white: #fffdf5; /* same white as main page */
 
   background: var(--lm-cream);
   color: var(--lm-navy);
@@ -45,6 +45,16 @@
     #000 0 22px,
     transparent 22px 44px
   );
+}
+
+.lm-dots {
+  --d: 1px;
+  background-image: radial-gradient(
+    circle at var(--d) var(--d),
+    var(--lm-navy-soft) calc(var(--d) - 1px),
+    transparent var(--d)
+  );
+  background-size: 25px 25px;
 }
 
 .lumenite details > summary {

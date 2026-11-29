@@ -20,7 +20,10 @@ const PARENT_INFO = [
 
 export function ForParents() {
   return (
-    <section id="parents" className="scroll-mt-20 py-20">
+    <section
+      id="parents"
+      className="scroll-mt-20 bg-[var(--lm-white)] py-20"
+    >
       <div className="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-[1fr_2fr]">
         <div>
           <SectionHeading>

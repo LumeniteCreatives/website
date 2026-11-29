@@ -37,7 +37,7 @@ const FAQ = [
 
 export function Faq() {
   return (
-    <section id="faq" className="scroll-mt-20 bg-[var(--lm-white)] py-20">
+    <section id="faq" className="scroll-mt-20 bg-[var(--lm-cream)] py-20">
       <div className="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-[1fr_2fr]">
         <div>
           <SectionHeading>FAQ</SectionHeading>
@@ -66,7 +66,7 @@ export function Faq() {
           {FAQ.map(([q, a]) => (
             <details
               key={q}
-              className="rounded-xl border-2 border-[var(--lm-navy)]/10 bg-[var(--lm-cream)] px-5 py-4 open:border-[var(--lm-cyan)]"
+              className="rounded-xl border-2 border-[var(--lm-navy)]/10 bg-[var(--lm-white)] px-5 py-4 open:border-[var(--lm-cyan)]"
             >
               <summary className="flex cursor-pointer items-center justify-between gap-4 font-bold">
                 {q}
