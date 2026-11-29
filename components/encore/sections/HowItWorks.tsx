@@ -1,7 +1,10 @@
 import Image from "next/image";
+import { FilmStrip } from "@/components/brand/FilmStrip";
 import { SectionHeading } from "@/components/brand/SectionHeading";
-import { Sprockets } from "@/components/brand/Sprockets";
 
+const FRAME = "w-[max(240px,calc(100vw/3.6))] shrink-0";
+
+// todo: swap photos
 const STEPS = [
   {
     img: "/assets/cards/steps/step1.JPG",
@@ -26,36 +29,48 @@ const STEPS = [
   },
 ];
 
+function BlankFrame() {
+  return (
+    <div aria-hidden="true" className={FRAME}>
+      <div className="aspect-[3/2] rounded-sm bg-[var(--lm-navy-soft)]" />
+    </div>
+  );
+}
+
 export function HowItWorks() {
   return (
     <section
       id="how-it-works"
-      className="scroll-mt-20 bg-[var(--lm-white)] py-20"
+      className="scroll-mt-20 overflow-x-clip bg-[var(--lm-cream-light)] py-20"
     >
-      <div className="mx-auto max-w-7xl px-6">
-        <SectionHeading intro="Four steps from showing up to winning prizes.">
-          How it
-          <br />
-          works
-        </SectionHeading>
-      </div>
-
-      {/* film strip */}
-      <div className="bg-[var(--lm-navy)] py-3 text-[var(--lm-cream)]">
-        <Sprockets />
-        <ol className="mx-auto grid max-w-7xl grid-cols-1 gap-4 px-6 py-6 sm:grid-cols-2 lg:grid-cols-4">
+      <FilmStrip
+        header={
+          <div className="mx-auto max-w-7xl px-6">
+            <SectionHeading>
+              How it
+              <br />
+              works
+            </SectionHeading>
+          </div>
+        }
+      >
+        <BlankFrame />
+        <ol className="contents">
           {STEPS.map((step, i) => (
-            <li key={step.text} className="flex flex-col gap-3">
-              <div className="relative aspect-[4/3] overflow-hidden rounded-md border-4 border-[var(--lm-cyan)]">
+            <li
+              key={step.text}
+              className={`${FRAME} flex flex-col gap-3`}
+            >
+              <div className="relative aspect-[3/2] overflow-hidden rounded-sm">
                 <Image
                   src={step.img}
                   alt={step.alt}
                   fill
-                  sizes="(min-width: 1024px) 300px, 90vw"
+                  sizes="(min-width: 1024px) 28vw, 240px"
                   className="object-cover"
                 />
               </div>
-              <p className="text-xs font-bold tracking-widest text-[var(--lm-green)]">
+              <p className="text-xs font-bold tracking-widest text-[var(--lm-teal)]">
                 STEP {i + 1}
               </p>
               <p className="lm-subtitle text-xl">{step.text}</p>
@@ -65,8 +80,8 @@ export function HowItWorks() {
             </li>
           ))}
         </ol>
-        <Sprockets />
-      </div>
+        <BlankFrame />
+      </FilmStrip>
     </section>
   );
 }
