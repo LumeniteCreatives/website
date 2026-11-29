@@ -63,10 +63,9 @@ export function Faq() {
         </div>
 
         <div className="flex flex-col gap-3">
-          {FAQ.map(([q, a], i) => (
+          {FAQ.map(([q, a]) => (
             <details
               key={q}
-              open={i === 0}
               className="rounded-xl border-2 border-[var(--lm-navy)]/10 bg-[var(--lm-cream)] px-5 py-4 open:border-[var(--lm-cyan)]"
             >
               <summary className="flex cursor-pointer items-center justify-between gap-4 font-bold">
