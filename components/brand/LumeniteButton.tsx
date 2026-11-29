@@ -13,7 +13,7 @@ type Props = {
 } & Omit<ButtonHTMLAttributes<HTMLButtonElement>, "className" | "children">;
 
 const base =
-  "inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 font-bold text-sm " +
+  "inline-flex items-center justify-center gap-2 rounded-md px-5 py-2.5 font-bold text-sm " +
   "transition-all duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-4 " +
   "focus-visible:outline-[var(--lm-cyan)] disabled:pointer-events-none disabled:opacity-60";
 

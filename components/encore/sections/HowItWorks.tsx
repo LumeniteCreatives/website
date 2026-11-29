@@ -4,28 +4,26 @@ import { SectionHeading } from "@/components/brand/SectionHeading";
 
 const FRAME = "w-[max(240px,calc(100vw/3.6))] shrink-0";
 
-// todo: swap photos
 const STEPS = [
   {
-    img: "/assets/cards/steps/step1.JPG",
-    alt: "Participants checking in",
+    img: "/assets/encore/steps/show_up_to_the_event.jpg",
+    alt: "A participant in Limelight sunglasses outside a workshop room",
     text: "Show up to the event!",
   },
   {
-    img: "/assets/cards/steps/step2.JPG",
-    alt: "A workshop in progress",
+    img: "/assets/encore/steps/learn_from_workshops.jpg",
+    alt: "A speaker presenting a story structure workshop",
     text: "Learn from workshops.",
   },
   {
-    img: "/assets/cards/steps/step3.jpg",
-    alt: "A team filming a scene",
+    img: "/assets/encore/steps/make_your_own_film.jpg",
+    alt: "A team filming a scene with a clapperboard",
     text: "Make your own film.",
   },
   {
-    img: "/assets/cards/steps/step4.JPG",
-    alt: "The closing screening",
+    img: "/assets/encore/steps/win_prizes.jpg",
+    alt: "A people holding their prizes",
     text: "Win prizes!",
-    note: "Every film is shown at the closing screening.",
   },
 ];
 
@@ -74,9 +72,6 @@ export function HowItWorks() {
                 STEP {i + 1}
               </p>
               <p className="lm-subtitle text-xl">{step.text}</p>
-              {step.note && (
-                <p className="text-sm text-[var(--lm-cream)]/70">{step.note}</p>
-              )}
             </li>
           ))}
         </ol>
