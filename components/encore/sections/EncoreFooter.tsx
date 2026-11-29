@@ -1,6 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import {
+  SiInstagram,
+  SiTiktok,
+  SiYoutube,
+} from "@icons-pack/react-simple-icons";
 import { SponsorButton } from "@/components/encore/SponsorButton";
 import {
   EMAIL,
@@ -15,9 +20,9 @@ const linkClass =
   "text-[var(--lm-cream)] transition-colors hover:text-[var(--lm-cyan)]";
 
 const SOCIALS = [
-  { label: "IG", name: "Instagram", href: INSTAGRAM },
-  { label: "TT", name: "TikTok", href: TIKTOK },
-  { label: "YT", name: "YouTube", href: YOUTUBE },
+  { Icon: SiInstagram, name: "Instagram", href: INSTAGRAM },
+  { Icon: SiTiktok, name: "TikTok", href: TIKTOK },
+  { Icon: SiYoutube, name: "YouTube", href: YOUTUBE },
 ];
 
 function Column({ title, children }: { title: string; children: ReactNode }) {
@@ -54,7 +59,7 @@ export function EncoreFooter() {
               <br />
               SAE University College, Sydney
             </p>
-            <ul className="mt-6 flex gap-3">
+            <ul className="mt-6 flex items-center gap-6">
               {SOCIALS.map((s) => (
                 <li key={s.name}>
                   <a
@@ -62,9 +67,9 @@ export function EncoreFooter() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={s.name}
-                    className="flex h-10 w-10 items-center justify-center rounded-md border border-[var(--lm-cream)]/40 text-xs font-bold transition-colors hover:border-[var(--lm-cyan)] hover:text-[var(--lm-cyan)]"
+                    className="block transition-opacity hover:opacity-50"
                   >
-                    {s.label}
+                    <s.Icon size={22} aria-hidden="true" />
                   </a>
                 </li>
               ))}
