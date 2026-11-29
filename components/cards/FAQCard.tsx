@@ -147,7 +147,7 @@ export function FAQCard() {
           <p className="mt-6 max-w-3xl pl-4 font-body">
             Got more questions as a parent or guardian?{" "}
             <a
-              href="/policies/Limelight Genesis Parents Guide.pdf"
+              href="/policies/Lumenite Encore Parents Guide.pdf"
               className="font-bold underline decoration-[var(--ontik-accent)] underline-offset-4 transition-colors hover:text-[var(--ontik-accent)]"
             >
               Read our parents&apos; guide

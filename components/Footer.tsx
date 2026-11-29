@@ -24,6 +24,12 @@ export function Footer() {
 
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-body font-bold">
             <Link
+              href="/terms-of-service"
+              className="transition-opacity hover:opacity-50"
+            >
+              TERMS OF SERVICE
+            </Link>
+            <Link
               href="/code-of-conduct"
               className="transition-opacity hover:opacity-50"
             >

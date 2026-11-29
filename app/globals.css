@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "../components/brand/lumenite.css";
 
 @theme {
   --font-display: var(--font-display);

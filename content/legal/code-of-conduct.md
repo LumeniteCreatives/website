@@ -2,7 +2,7 @@
 eyebrow: "Legal / Code of Conduct"
 title: "Code of conduct."
 intro: "The Code of Conduct outlines the standards we expect from everyone involved with Lumenite Creatives, and the steps we take when those expectations are not met."
-lastUpdated: "31 August 2026"
+lastUpdated: "30 November 2026"
 ---
 
 ## Why this matters
@@ -11,7 +11,7 @@ Lumenite exists because a group of teenagers wanted young filmmakers to have a s
 
 We want everyone who picks up a camera at one of our events to be able to trust the people around them.
 
-This Code of Conduct exists plainly to outline what we expect from one another and what happens when those expectations are not met.
+This Code of Conduct exists plainly to outline what we expect from one another and what happens when those expectations are not met. Our expectations are covered below.
 
 - Lead With Kindness
 - Respect the Space
@@ -39,11 +39,9 @@ This Code of Conduct applies everywhere Lumenite Creatives operates, including:
 
 ## Lead with kindness
 
-Treat everyone with respect and equality, regardless of race, background, circumstances, sex, sexual orientation, personal characteristics, or event progress.
+Treat everyone with respect and equality, regardless of race, background, circumstances, sexual orientation, personal characteristics, or event progress.
 
 Lumenite Creatives does not make room for bullying, harassment, exclusion, inappropriate sexual advances, or discriminatory language.
-
-If you wouldn't say or do something with a Safeguarding Officer standing next to you, don't do it at all.
 
 ## Respect the space
 
@@ -53,7 +51,7 @@ Respect the venue, the equipment, and everyone running the event. This includes:
 - Never possessing or using alcohol, drugs, or weapons at any Lumenite event
 - No physical aggression, including threats or intimidation
 - Respecting the privacy of others
-- Not damaging event materials. If something breaks, that's okay, as long as you report it directly to a staff member or the Safeguarding Officer
+- Not damaging event materials. If something breaks, report it to designated staff
 - Not spamming our online services or posting sexual, inappropriate, or unwelcome content
 
 ## Keep it constructive
@@ -66,7 +64,7 @@ Constructive critique should stay focused on the goal, whether that's making a b
 
 ## Make improvements, not excuses
 
-Everyone covered by this Code of Conduct is expected to take responsibility in the event of a breach of our Release of Liability or Code of Conduct.
+Everyone covered by this Code of Conduct is expected to take responsibility in the event of a breach of our Terms of Service or Code of Conduct.
 
 In most instances, depending on the circumstances of the breach, consequences will take the form of a warning rather than a formal ban or other tangible action.
 
@@ -86,7 +84,16 @@ Further details are outlined in our [Privacy Policy](/privacy).
 
 You, or for those aged under 18, your designated parent or guardian, have the right to access, correct, delete, or restrict how we use your personal information.
 
-To exercise these rights, please complete the designated form or contact us using the details below.
+## What happens when expectations are not met
+
+Lumenite Creatives reviews every reported breach of this Code of Conduct based on its severity, context, and impact on the safety of others. Before taking any disciplinary action, we will take reasonable steps to hear all sides and mediate the situation fairly.
+
+In most circumstances, minor issues will be resolved with a simple warning. However, at Lumenite Creatives' discretion, further action may include:
+
+- Suspension from an event, resource or space
+- Permanent ban from events, resources or spaces
+- Notification of parents, carers, or relevant authorities
+- Reimbursment for damaged property
 
 ## Contact and reporting
 
@@ -96,10 +103,6 @@ Reports are treated confidentially and anonymously, and are shared only with tho
 
 | Role | Name | Email | Phone |
 | --- | --- | --- | --- |
-| Safeguarding Officer | Mr Reza Hossain | rezaru2000@yahoo.com | +61 401 209 543 |
+| Safeguarding Officer | Hammad Khawaja | hammadk@lumenitecreatives.org | +61 478 386 668 |
 | Deputy Safeguarding Officer | Ontik Reza | ontikr@lumenitecreatives.org | +61 493 686 190 |
-| Emergency Services | — | — | 000 |
-
-## Review and updates
-
-This Code of Conduct is still under review as Lumenite Creatives grows and will continue to be subject to revision.
+| Emergency Services | -- | -- | 000 |
