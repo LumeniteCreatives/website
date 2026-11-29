@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { LumeniteButton } from "@/components/brand/LumeniteButton";
+import { FormButton } from "@/components/encore/FormButton";
 
 const links = [
   { label: "HOW IT WORKS", href: "#how-it-works" },
@@ -79,9 +79,7 @@ export function EncoreNavbar() {
           ))}
         </div>
 
-        <LumeniteButton href="https://lumenitecreatives.fillout.com/rsvp">
-          REGISTER INTEREST {">"}
-        </LumeniteButton>
+        <FormButton form="rsvp">REGISTER INTEREST {">"}</FormButton>
       </nav>
     </header>
   );

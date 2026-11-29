@@ -6,12 +6,11 @@ import {
   SiTiktok,
   SiYoutube,
 } from "@icons-pack/react-simple-icons";
+import { FormButton } from "@/components/encore/FormButton";
 import { SponsorButton } from "@/components/encore/SponsorButton";
 import {
   EMAIL,
   INSTAGRAM,
-  MENTOR_HREF,
-  RSVP_HREF,
   TIKTOK,
   YOUTUBE,
 } from "@/components/encore/links";
@@ -100,24 +99,14 @@ export function EncoreFooter() {
 
           <Column title="Get involved">
             <li>
-              <a
-                href={RSVP_HREF}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={linkClass}
-              >
+              <FormButton form="rsvp" unstyled className={linkClass}>
                 Register interest
-              </a>
+              </FormButton>
             </li>
             <li>
-              <a
-                href={MENTOR_HREF}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={linkClass}
-              >
+              <FormButton form="mentor" unstyled className={linkClass}>
                 Become a mentor
-              </a>
+              </FormButton>
             </li>
             <li>
               <SponsorButton

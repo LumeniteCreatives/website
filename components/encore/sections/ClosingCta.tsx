@@ -1,6 +1,5 @@
-import { LumeniteButton } from "@/components/brand/LumeniteButton";
 import { Sprockets } from "@/components/brand/Sprockets";
-import { RSVP_HREF, MENTOR_HREF } from "@/components/encore/links";
+import { FormButton } from "@/components/encore/FormButton";
 
 export function ClosingCta() {
   return (
@@ -24,12 +23,10 @@ export function ClosingCta() {
             <span className="text-[var(--lm-green)]">illuminated.</span>
           </h2>
           <div className="flex flex-wrap gap-3">
-            <LumeniteButton href={RSVP_HREF}>
-              Register interest →
-            </LumeniteButton>
-            <LumeniteButton href={MENTOR_HREF} variant="secondary">
+            <FormButton form="rsvp">Register interest →</FormButton>
+            <FormButton form="mentor" variant="secondary">
               Become a Mentor
-            </LumeniteButton>
+            </FormButton>
           </div>
         </div>
       </div>

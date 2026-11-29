@@ -1,8 +1,7 @@
 import Image from "next/image";
 import { Countdown } from "@/components/encore/Countdown";
-import { LumeniteButton } from "@/components/brand/LumeniteButton";
 import { SponsorButton } from "@/components/encore/SponsorButton";
-import { RSVP_HREF, MENTOR_HREF } from "@/components/encore/links";
+import { FormButton } from "@/components/encore/FormButton";
 
 const DETAILS = [
   "6 and 7 Feb 2027",
@@ -43,16 +42,14 @@ export function EncoreHero() {
           </p>
 
           <div className="flex flex-wrap items-center gap-4">
-            <LumeniteButton href={RSVP_HREF}>
-              Register interest →
-            </LumeniteButton>
-            <LumeniteButton
-              href={MENTOR_HREF}
+            <FormButton form="rsvp">Register interest →</FormButton>
+            <FormButton
+              form="mentor"
               variant="secondary"
               className="bg-[var(--lm-white)]"
             >
               Become a Mentor
-            </LumeniteButton>
+            </FormButton>
           </div>
           <SponsorButton variant="tertiary" className="self-start">
             Interested in sponsoring?
