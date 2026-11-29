@@ -73,7 +73,9 @@ export default function RootLayout({
 
           {children}
 
-          <Footer />
+          <HideOnRoutes routes={["/encore"]}>
+            <Footer />
+          </HideOnRoutes>
         </FilloutProvider>
       </body>
     </html>
