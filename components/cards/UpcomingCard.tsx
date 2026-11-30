@@ -15,8 +15,8 @@ type Social = {
 const SOCIALS: Social[] = [
   {
     name: "Instagram",
-    handle: "@_lumenitecreatives",
-    href: "https://www.instagram.com/_lumenitecreatives",
+    handle: "@lumenitecreatives.sydney",
+    href: "https://www.instagram.com/lumenitecreatives.sydney",
     Icon: SiInstagram,
   },
   {

@@ -16,7 +16,7 @@ export function Schedule() {
             the full schedule lands here closer to the weekend.
           </p>
           <LumeniteButton href={INSTAGRAM} variant="secondary">
-            Follow @_lumenitecreatives →
+            Follow @lumenitecreatives.sydney →
           </LumeniteButton>
         </div>
 

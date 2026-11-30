@@ -62,7 +62,7 @@ export function Footer() {
               <SiYoutube size={30} />
             </Link>
             <Link
-              href="https://www.instagram.com/_lumenitecreatives"
+              href="https://www.instagram.com/lumenitecreatives.sydney"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
