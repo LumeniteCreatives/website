@@ -1,14 +1,19 @@
-.lumenite {
-  --lm-cyan: #74dfeb; /* highlighter for interactive elements */
+:root {
+  --lm-white: #fffdf5;
   --lm-cream: #f6efe5; /* main bg text on dark */
-  --lm-navy: #060f16; /* text col dark bg */
-  --lm-navy-soft: #1d2a48; /* header/dark panels */
+  --lm-navy: #1a172b; /* dark bg, buttons */
+  --lm-navy-soft: #1d2a48; /* text col, header/dark panels */
+  --lm-cyan: #58c8d4; /* highlighter for interactive elements */
   --lm-teal: #95d5d3; /* supporting bg */
-  --lm-green: #33cb66; /* accent col, focus words */
-  --lm-white: #fffdf5; /* same white as main page */
+  --lm-green: #90c031; /* accent col, focus words */
 
+  --lm-cyan-on-dark: #74dfeb;
+  --lm-green-on-dark: #aac948;
+}
+
+.lumenite {
   background: var(--lm-cream);
-  color: var(--lm-navy);
+  color: var(--lm-navy-soft);
   font-family: var(--font-lumenite-body), system-ui, sans-serif;
   scroll-behavior: smooth;
 }

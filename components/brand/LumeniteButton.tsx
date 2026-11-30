@@ -28,11 +28,11 @@ const variants: Record<Tone, Record<Variant, string>> = {
   },
   dark: {
     primary:
-      "bg-[var(--lm-cyan)] text-[var(--lm-navy)] hover:bg-[var(--lm-green)]",
+      "bg-[var(--lm-cyan-on-dark)] text-[var(--lm-navy)] hover:bg-[var(--lm-green-on-dark)]",
     secondary:
-      "border-2 border-[var(--lm-cyan)] text-[var(--lm-cyan)] hover:bg-[var(--lm-cyan)] hover:text-[var(--lm-navy)]",
+      "border-2 border-[var(--lm-cyan-on-dark)] text-[var(--lm-cyan-on-dark)] hover:bg-[var(--lm-cyan-on-dark)] hover:text-[var(--lm-navy)]",
     tertiary:
-      "px-0! underline underline-offset-4 decoration-[var(--lm-cyan)] decoration-2 hover:text-[var(--lm-cyan)]",
+      "px-0! underline underline-offset-4 decoration-[var(--lm-cyan-on-dark)] decoration-2 hover:text-[var(--lm-cyan-on-dark)]",
   },
 };
 
