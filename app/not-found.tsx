@@ -1,4 +1,4 @@
-import { Button } from "@/components/Button";
+import { LumeniteButton } from "@/components/brand/LumeniteButton";
 
 function SparkleBig(props: React.SVGProps<SVGSVGElement>) {
   return (
@@ -55,10 +55,10 @@ export default function NotFound() {
         </p>
 
         <div className="mt-8 flex flex-wrap justify-center gap-4 text-lg">
-          <Button href="/">BACK TO HOME {">"}</Button>
-          <Button href="/#upcoming" variant="secondary">
+          <LumeniteButton href="/">BACK TO HOME {">"}</LumeniteButton>
+          <LumeniteButton href="/#upcoming" variant="secondary">
             UPCOMING EVENTS {">"}
-          </Button>
+          </LumeniteButton>
         </div>
       </div>
     </main>

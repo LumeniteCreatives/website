@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 
-import { Button } from "@/components/Button";
+import { LumeniteButton } from "@/components/brand/LumeniteButton";
 import { scrollToCard } from "@/lib/scrollToCard";
 
 const links = [
@@ -102,12 +102,12 @@ export default function Navbar() {
           </div>
         )}
 
-        {/* <Button href="#apply" variant="secondary">
+        {/* <LumeniteButton href="#apply" variant="secondary">
           JOIN THE TEAM {">"}
-        </Button> */}
-        <Button href="/encore" variant="secondary">
+        </LumeniteButton> */}
+        <LumeniteButton href="/encore" variant="secondary">
           REGISTER FOR ENCORE {">"}
-        </Button>
+        </LumeniteButton>
       </nav>
     </header>
   );

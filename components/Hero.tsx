@@ -4,7 +4,7 @@ import { SponsorModal } from "@/components/SponsorModal";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { Button } from "@/components/Button";
+import { LumeniteButton } from "@/components/brand/LumeniteButton";
 
 // Swap these placeholder photos for real event stills — drop files in
 // /public/images/polaroids/ (or wherever your assets live) and update the
@@ -296,13 +296,13 @@ export function Hero() {
         </p>
 
         <div className="pointer-events-auto mt-8 flex gap-4 text-lg">
-          <Button href="/encore">REGISTER FOR ENCORE {">"}</Button>
-          {/* <Button href="#upcoming" variant="secondary">
+          <LumeniteButton href="/encore">REGISTER FOR ENCORE {">"}</LumeniteButton>
+          {/* <LumeniteButton href="#upcoming" variant="secondary">
             UPCOMING EVENTS {">"}
-          </Button> */}
-          <Button href="#timeline" variant="secondary">
+          </LumeniteButton> */}
+          <LumeniteButton href="#timeline" variant="secondary">
             WATCH THE FILMS {">"}
-          </Button>
+          </LumeniteButton>
         </div>
 
         {/* Video polaroid — mobile/tablet only, sits under the CTA buttons */}
