@@ -161,7 +161,7 @@ function RecapVideo() {
 
   return (
     <div className="relative px-6 pb-20 md:px-16 md:pb-28">
-      <h3 className="font-display text-[clamp(2.5rem,5.5vw,4.5rem)] leading-[0.9] tracking-[-0.04em]">
+      <h3 className="font-display text-[clamp(2.5rem,5.5vw,4.5rem)] leading-[0.9] tracking-[-0.01em]">
         The weekend in review
       </h3>
 
@@ -181,7 +181,7 @@ function RecapVideo() {
           <span className="font-body text-sm tracking-[0.2em] text-[var(--lc-mint)]">
             Recap film
           </span>
-          <p className="mt-3 font-display text-[clamp(2rem,4vw,3.5rem)] leading-[1.05] tracking-[-0.02em]">
+          <p className="mt-3 font-display text-[clamp(2rem,4vw,3.5rem)] leading-[1.05] tracking-[-0.01em]">
             How 50 Teenagers Made Films in a Weekend
           </p>
           <p className="mt-4 max-w-sm font-body text-base opacity-80 md:text-lg">
@@ -223,7 +223,7 @@ function WinnerInfo({ w, large = false }: { w: Winner; large?: boolean }) {
         {w.place}
       </span>
       <p
-        className={`mt-3 font-display leading-[1.05] tracking-[-0.02em] ${
+        className={`mt-3 font-display leading-[1.05] tracking-[-0.01em] ${
           large ? "text-[clamp(2rem,4vw,3.5rem)]" : "text-3xl md:text-4xl"
         }`}
       >
@@ -239,7 +239,7 @@ function Winners() {
 
   return (
     <div className="relative border-t border-current/20 px-6 py-16 md:px-16 md:py-24">
-      <h3 className="font-display text-[clamp(2.5rem,5.5vw,4.5rem)] leading-[0.9] tracking-[-0.04em]">
+      <h3 className="font-display text-[clamp(2.5rem,5.5vw,4.5rem)] leading-[0.9] tracking-[-0.01em]">
         Winners
       </h3>
 
@@ -317,7 +317,7 @@ export function TimelineCard() {
           </div>
 
           <div>
-            <h2 className="font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.07em]">
+            <h2 className="font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.01em]">
               <span className="font-bold">Limelight GENESIS</span>
               <br />
               <span>Our first film-a-thon</span>
@@ -339,7 +339,7 @@ export function TimelineCard() {
                   <dt className="mt-2 font-body text-base text-[var(--lc-mint)] md:text-lg">
                     {label}
                   </dt>
-                  <dd className="font-display text-[clamp(3.5rem,7vw,6rem)] leading-none tracking-[-0.05em]">
+                  <dd className="font-display text-[clamp(3.5rem,7vw,6rem)] leading-none tracking-[-0.01em]">
                     {value}
                   </dd>
                 </div>

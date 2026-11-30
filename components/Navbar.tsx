@@ -86,13 +86,13 @@ export default function Navbar() {
                   <button
                     type="button"
                     onClick={() => handleNavClick(id)}
-                    className="px-3 py-2 font-display text-sm font-bold tracking-[0.12em] transition-opacity hover:opacity-50"
+                    className="px-3 py-2 font-body text-sm font-bold tracking-[0.12em] transition-opacity hover:opacity-50"
                   >
                     {link.label}
                   </button>
 
                   {index < links.length - 1 && (
-                    <span aria-hidden="true" className="font-display text-sm">
+                    <span aria-hidden="true" className="font-body text-sm">
                       /
                     </span>
                   )}

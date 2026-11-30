@@ -124,7 +124,7 @@ export function TeamCard() {
         </span>
 
         <div>
-          <h2 className="relative inline-block font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.07em]">
+          <h2 className="relative inline-block font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.01em]">
             The
             <br />
             <span className="relative inline-block font-bold text-[var(--ontik-accent)]">

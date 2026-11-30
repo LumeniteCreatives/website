@@ -41,7 +41,7 @@ export default function NotFound() {
     <main className="relative min-h-dvh overflow-hidden">
       <div className="mx-auto relative z-10 flex min-h-dvh max-w-7xl flex-col items-center justify-center px-6 text-center">
         <div className="relative">
-          <h1 className="max-w-5xl text-[3.5rem] md:text-[clamp(3.75rem,6rem,10rem)] font-display leading-[0.8] tracking-[-0.06em] md:tracking-[-0.08em]">
+          <h1 className="max-w-5xl text-[3.5rem] md:text-[clamp(3.75rem,6rem,10rem)] font-title leading-[0.9] tracking-[-0.01em]">
             Not found
           </h1>
           

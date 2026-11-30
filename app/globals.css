@@ -2,8 +2,9 @@
 @import "../components/brand/lumenite.css";
 
 @theme {
-  --font-display: var(--font-display);
-  --font-body: var(--font-regular);
+  --font-display: var(--font-lumenite-subtitle), serif;
+  --font-title: var(--font-lumenite-title), var(--font-lumenite-subtitle), serif;
+  --font-body: var(--font-lumenite-body), system-ui, sans-serif;
 
   --animate-marquee: marquee 25s linear infinite;
   --animate-marquee-reverse: marquee-reverse 25s linear infinite;

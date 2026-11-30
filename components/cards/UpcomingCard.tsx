@@ -57,7 +57,7 @@ function SocialLink({ s }: { s: Social }) {
       <span className="relative flex min-h-[12rem] flex-col justify-between gap-8 border-2 border-black bg-[var(--background)] p-6 text-[var(--foreground)] transition-transform duration-200 group-hover:translate-x-2 group-hover:translate-y-2 motion-reduce:transition-none md:p-8">
         <Icon size={44} aria-hidden="true" />
         <span className="flex flex-col gap-1">
-          <span className="font-display text-3xl leading-[0.95] tracking-[-0.03em] md:text-4xl">
+          <span className="font-display text-3xl leading-[0.95] tracking-[-0.01em] md:text-4xl">
             {s.name}
           </span>
           <span className="font-body text-base opacity-70 md:text-lg">
@@ -93,7 +93,7 @@ export function UpcomingCard() {
           Up next
         </div>
 
-        <h2 className="font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.07em]">
+        <h2 className="font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.01em]">
           <span className="font-bold">Lumenite Encore,</span>
           <br />
           <span>6&ndash;7 Feb 2027.</span>

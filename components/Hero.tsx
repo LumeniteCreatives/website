@@ -268,7 +268,7 @@ export function Hero() {
         </Link>
 
         <div className="relative">
-          <h1 className="max-w-5xl text-[3.5rem] md:text-[clamp(3.75rem,6rem,10rem)] font-display leading-[0.8] tracking-[-0.06em] md:tracking-[-0.08em]">
+          <h1 className="max-w-5xl text-[2.5rem] md:text-[clamp(3.5rem,5.5rem,9rem)] font-title leading-[0.9] tracking-[-0.01em]">
             Your story,
           </h1>
 
@@ -278,7 +278,7 @@ export function Hero() {
         </div>
 
         <div className="relative">
-          <h1 className="max-w-5xl text-[3.75rem] md:text-[clamp(4rem,6rem,11rem)] font-display font-bold leading-[0.8] tracking-[-0.06em] md:tracking-[-0.08em]">
+          <h1 className="max-w-5xl text-[2.75rem] md:text-[clamp(3.75rem,5.5rem,10rem)] font-title leading-[0.9] tracking-[-0.01em]">
             {" "}
             <span className="relative inline-block text-[var(--ontik-accent)]">
               illuminated.

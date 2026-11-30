@@ -139,7 +139,7 @@ return (
         </span>
 
         <div>
-          <h2 className="font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.07em]">
+          <h2 className="font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.01em]">
             Our <span className="relative inline-block font-bold text-[var(--ontik-accent)]">
               sponsors.
               <SponsorSquiggle className="pointer-events-none absolute left-0 top-full mt-1 h-auto w-full" />
