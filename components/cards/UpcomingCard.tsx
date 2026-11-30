@@ -80,11 +80,11 @@ export function UpcomingCard() {
       style={
         {
           "--lc-cream": "var(--background)",
-          "--lc-green": "#01995C",
-          "--lc-accent": "var(--ontik-accent, #01995C)",
-          "--lc-green-bright": "#3FBF86",
-          "--lc-mint": "#81D7D4",
-          "--lc-lime": "#AAC94F",
+          "--lc-green": "var(--lm-green)",
+          "--lc-accent": "var(--lm-green-on-dark)",
+          "--lc-green-bright": "var(--lm-green-on-dark)",
+          "--lc-mint": "var(--lm-teal)",
+          "--lc-lime": "var(--lm-green-on-dark)",
         } as React.CSSProperties
       }
     >

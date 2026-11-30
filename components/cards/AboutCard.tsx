@@ -10,7 +10,7 @@ function LimelightSquiggle(props: React.SVGProps<SVGSVGElement>) {
     >
       <path
         d="M6.85547 6.85547C8.46379 9.55225 14.9458 12.8014 21.7203 16.3186C35.9371 23.6997 62.5782 17.1552 72.8861 13.638C80.4373 11.0615 89.1237 9.03239 96.1824 8.21198C104.355 7.26215 114.045 7.92768 121.899 13.0613C129.141 17.7945 136.789 21.9965 144.643 24.7176C151.856 27.2163 171.327 27.9749 185.526 25.01C193.845 23.2729 200.147 20.4044 213.931 14.4585C223.781 10.21 241.736 11.7292 255.114 14.9621C262.672 16.7884 268.379 21.9965 275.153 24.7176C282.869 27.8169 290.57 30.6717 301.942 30.956C311.359 31.1914 318.74 25.8304 326.595 22.8412C333.984 20.0294 339.86 15.5307 346.366 13.3619C349.607 12.2815 352.872 11.1931 356.113 10.9169C363.479 10.2892 369.102 18.7473 375.608 22.8169C381.676 26.612 388.597 30.1193 395.103 32.8405C401.43 35.4867 410.236 36.0977 419.196 34.2132C426.932 32.586 433.532 26.9027 441.939 22.0371C448.265 18.3764 455.204 17.1552 469.801 16.8709C478.179 16.7078 485.519 21.9965 492.577 26.3341C499.24 30.4281 505.566 33.9208 512.072 36.0896C518.436 38.2109 525.061 36.6501 531.567 34.4813C538.073 32.3125 545.628 28.0074 553.491 23.6535C562.792 18.5033 571.621 21.4766 578.68 24.4414C585.186 26.8864 591.668 30.1193 598.174 31.4921C599.807 31.7601 601.415 32.2962 603.072 32.8486"
-        stroke="#01995C"
+        stroke="var(--lm-green)"
         strokeWidth="10"
         strokeLinecap="square"
         strokeLinejoin="round"
@@ -82,8 +82,8 @@ export function AboutCard() {
         </div>
 
         <Sparkle className="pointer-events-none absolute -top-10 -right-5 h-16 w-11 rotate-[8deg] text-[var(--ontik-accent)] md:-top-14 md:-right-20 md:h-24 md:w-16" />
-        <Sparkle className="pointer-events-none absolute -top-4 right-10 h-6 w-4 rotate-[-6deg] text-[#1B2340] md:-top-12 md:right-16 md:h-9 md:w-6" />
-        <Sparkle className="pointer-events-none absolute -bottom-8 -left-6 h-10 w-7 rotate-[-15deg] text-[#1B2340] md:-bottom-10 md:-left-9 md:h-14 md:w-10" />
+        <Sparkle className="pointer-events-none absolute -top-4 right-10 h-6 w-4 rotate-[-6deg] text-[var(--lm-navy)] md:-top-12 md:right-16 md:h-9 md:w-6" />
+        <Sparkle className="pointer-events-none absolute -bottom-8 -left-6 h-10 w-7 rotate-[-15deg] text-[var(--lm-navy)] md:-bottom-10 md:-left-9 md:h-14 md:w-10" />
       </div>
     </article>
   );
