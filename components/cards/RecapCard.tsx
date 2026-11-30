@@ -68,9 +68,9 @@ function Frame({
     >
       <div
         aria-hidden="true"
-        className="absolute inset-0 translate-x-3 translate-y-3 bg-[var(--lc-accent)] md:translate-x-4 md:translate-y-4"
+        className="absolute inset-0 rounded-md translate-x-3 translate-y-3 bg-[var(--lc-accent)] md:translate-x-4 md:translate-y-4"
       />
-      <div className="absolute inset-0 overflow-hidden border-2 border-black bg-[var(--background)]">
+      <div className="absolute inset-0 overflow-hidden rounded-md border-2 border-[var(--lm-navy)] bg-[var(--background)]">
         {children}
       </div>
     </div>

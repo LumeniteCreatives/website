@@ -52,9 +52,9 @@ function SocialLink({ s }: { s: Social }) {
     >
       <span
         aria-hidden="true"
-        className="absolute inset-0 translate-x-3 translate-y-3 bg-[var(--lc-accent)] md:translate-x-4 md:translate-y-4"
+        className="absolute inset-0 rounded-md translate-x-3 translate-y-3 bg-[var(--lc-accent)] md:translate-x-4 md:translate-y-4"
       />
-      <span className="relative flex min-h-[12rem] flex-col justify-between gap-8 border-2 border-black bg-[var(--background)] p-6 text-[var(--foreground)] transition-transform duration-200 group-hover:translate-x-2 group-hover:translate-y-2 motion-reduce:transition-none md:p-8">
+      <span className="relative flex min-h-[12rem] flex-col justify-between gap-8 rounded-md border-2 border-[var(--lm-navy)] bg-[var(--background)] p-6 text-[var(--foreground)] transition-transform duration-200 group-hover:translate-x-2 group-hover:translate-y-2 motion-reduce:transition-none md:p-8">
         <Icon size={44} aria-hidden="true" />
         <span className="flex flex-col gap-1">
           <span className="font-display text-3xl leading-[0.95] tracking-[-0.01em] md:text-4xl">
