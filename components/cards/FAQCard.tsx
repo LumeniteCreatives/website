@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import { Divider } from "@/components/brand/Divider";
 
 const faqs = [
   {
@@ -95,8 +96,9 @@ export function FAQCard() {
         <div>
           <h2 className="relative inline-block font-display  text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.01em]">
             Questions?
-            <QuestionsSquiggle className="pointer-events-none absolute left-0 top-full mt-1 h-auto w-full text-[var(--ontik-accent)]" />
+            {/*<QuestionsSquiggle className="pointer-events-none absolute left-0 top-full mt-1 h-auto w-full text-[var(--ontik-accent)]" />*/}
           </h2>
+          <Divider className="mt-6 w-48" />
 
           <div className="mt-14 max-w-3xl divide-y divide-[var(--border)] border-y border-[var(--border)]">
             {faqs.map((faq, index) => {

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Divider } from "@/components/brand/Divider";
 
 function LimelightSquiggle(props: React.SVGProps<SVGSVGElement>) {
   return (
@@ -47,9 +48,10 @@ export function AboutCard() {
             <br />
             <span className="relative inline-block font-bold text-[var(--ontik-accent)]">
               own story.
-              <LimelightSquiggle className="pointer-events-none absolute left-0 top-full mt-0 h-auto w-5/6" />
+              {/*<LimelightSquiggle className="pointer-events-none absolute left-0 top-full mt-0 h-auto w-5/6" />*/}
             </span>
           </h2>
+          <Divider className="mt-6 w-48" />
 
           <p className="mt-10 max-w-xl font-body text-lg leading-relaxed md:text-xl">
             We&apos;re giving the next generation of screenwriters,

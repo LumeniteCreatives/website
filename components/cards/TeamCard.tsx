@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Divider } from "@/components/brand/Divider";
 
 function TeamSquiggle(props: React.SVGProps<SVGSVGElement>) {
   return (
@@ -129,9 +130,10 @@ export function TeamCard() {
             <br />
             <span className="relative inline-block font-bold text-[var(--ontik-accent)]">
               team.
-              <TeamSquiggle className="pointer-events-none absolute left-0 top-full mt-1 h-auto w-full" />
+              {/*<TeamSquiggle className="pointer-events-none absolute left-0 top-full mt-1 h-auto w-full" />*/}
             </span>
           </h2>
+          <Divider className="mt-6 w-48" />
 
           <div className="relative mt-24">
             <Sparkle className="pointer-events-none absolute -top-10 right-4 h-14 w-10 rotate-[-16deg] text-[var(--foreground)] md:-top-20 md:right-34 md:h-16 md:w-12" />

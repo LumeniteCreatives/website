@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { SponsorModal } from "@/components/SponsorModal";
+import { Divider } from "@/components/brand/Divider";
 
 type Sponsor = { name: string; logoSrc?: string; link?: string };
 
@@ -142,9 +143,10 @@ return (
           <h2 className="font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.01em]">
             Our <span className="relative inline-block font-bold text-[var(--ontik-accent)]">
               sponsors.
-              <SponsorSquiggle className="pointer-events-none absolute left-0 top-full mt-1 h-auto w-full" />
+              {/*<SponsorSquiggle className="pointer-events-none absolute left-0 top-full mt-1 h-auto w-full" />*/}
             </span>
           </h2>
+          <Divider className="mt-6 w-48" />
 
           <a
             className="mt-16 inline-block max-w-xl font-body text-lg leading-relaxed md:text-xl"
