@@ -66,11 +66,7 @@ function Frame({
       className={`relative ${className}`}
       style={rotate ? { transform: `rotate(${rotate}deg)` } : undefined}
     >
-      <div
-        aria-hidden="true"
-        className="absolute inset-0 rounded-md translate-x-3 translate-y-3 bg-[var(--lc-accent)] md:translate-x-4 md:translate-y-4"
-      />
-      <div className="absolute inset-0 overflow-hidden rounded-md border-2 border-[var(--lm-navy)] bg-[var(--background)]">
+      <div className="absolute inset-0 overflow-hidden rounded-2xl border-[6px] border-[var(--lm-cyan-on-dark)] bg-[var(--background)]">
         {children}
       </div>
     </div>

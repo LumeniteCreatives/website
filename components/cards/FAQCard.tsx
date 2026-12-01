@@ -158,9 +158,7 @@ export function FAQCard() {
       </div>
 
       <div className="absolute right-[3vw] top-1/2 z-20 hidden aspect-[4/3] w-[38vw] max-w-6xl -translate-y-1/2 rotate-[1.5deg] lg:block xl:right-[5vw] xl:w-[40vw]">
-        <div className="absolute inset-0 rounded-md translate-x-3 translate-y-3 bg-[var(--ontik-accent)] md:translate-x-4 md:translate-y-4" />
-
-        <div className="absolute inset-0 overflow-hidden rounded-md border-2 border-[var(--lm-navy)] bg-[var(--background)]">
+        <div className="absolute inset-0 overflow-hidden rounded-2xl border-[6px] border-[var(--lm-cyan)] bg-[var(--background)]">
           <Image
             src="/assets/cards/event.png"
             alt=""
