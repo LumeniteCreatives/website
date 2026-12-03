@@ -313,8 +313,8 @@ export function TimelineCard() {
           </div>
 
           <div>
-            <h2 className="font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.01em]">
-              <span className="font-bold">Limelight GENESIS</span>
+            <h2 className="font-title text-[clamp(3rem,6.5vw,6.5rem)] leading-[1.05] tracking-[-0.01em]">
+              <span>Limelight GENESIS</span>
               <br />
               <span>Our first film-a-thon</span>
             </h2>

@@ -125,10 +125,10 @@ export function TeamCard() {
         </span>
 
         <div>
-          <h2 className="relative inline-block font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.01em]">
+          <h2 className="relative inline-block font-title text-[clamp(3rem,6.5vw,6.5rem)] leading-[1.05] tracking-[-0.01em]">
             The
             <br />
-            <span className="relative inline-block font-bold text-[var(--ontik-accent)]">
+            <span className="relative inline-block text-[var(--ontik-accent)]">
               team.
               {/*<TeamSquiggle className="pointer-events-none absolute left-0 top-full mt-1 h-auto w-full" />*/}
             </span>

@@ -84,13 +84,13 @@ export function UpcomingCard() {
         } as React.CSSProperties
       }
     >
-      <div className="relative flex flex-col px-6 py-12 md:px-16 md:py-16 lg:pb-24">
-        <div className="mb-6 font-body text-sm uppercase tracking-[0.15em] md:mb-16 lg:mb-28">
+      <div className="relative flex flex-col px-6 pb-12 pt-28 md:px-16 md:pb-16 md:pt-36 lg:pb-24">
+        <div className="mb-6 font-body text-sm uppercase tracking-[0.15em] md:mb-10">
           Up next
         </div>
 
-        <h2 className="font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.01em]">
-          <span className="font-bold">Lumenite Encore,</span>
+        <h2 className="font-title text-[clamp(3rem,6.5vw,6.5rem)] leading-[1.05] tracking-[-0.01em]">
+          <span>Lumenite Encore,</span>
           <br />
           <span>6&ndash;7 Feb 2027.</span>
         </h2>

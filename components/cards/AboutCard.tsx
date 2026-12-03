@@ -43,10 +43,10 @@ export function AboutCard() {
     <article className="relative h-full overflow-hidden bg-[var(--background)]">
       <div className="relative z-10 flex h-full flex-col justify-center px-6 py-12 md:px-16 lg:pr-[48%]">
         <div className="max-w-5xl">
-          <h2 className="font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.01em]">
+          <h2 className="font-title text-[clamp(3rem,6.5vw,6.5rem)] leading-[1.05] tracking-[-0.01em]">
             Direct your
             <br />
-            <span className="relative inline-block font-bold text-[var(--ontik-accent)]">
+            <span className="relative inline-block text-[var(--ontik-accent)]">
               own story.
               {/*<LimelightSquiggle className="pointer-events-none absolute left-0 top-full mt-0 h-auto w-5/6" />*/}
             </span>
