@@ -60,7 +60,7 @@ function TeamMarquee({
           >
             <div className="relative aspect-[3/4] w-full">
               <div className="absolute inset-0 translate-x-0 translate-y-0 bg-[var(--ontik-accent)] transition-transform duration-150 group-hover:translate-x-2 group-hover:translate-y-2" />
-              <div className="absolute inset-0 overflow-hidden border-2 border-black bg-[var(--surface)]">
+              <div className="absolute inset-0 overflow-hidden border-2 border-[var(--lm-navy)] bg-[var(--surface)]">
                 <Image
                   src={person.image}
                   alt={person.name}
