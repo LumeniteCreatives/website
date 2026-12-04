@@ -53,7 +53,7 @@ function SocialLink({ s }: { s: Social }) {
       <span className="relative flex min-h-[12rem] flex-col justify-between gap-8 rounded-xl border-2 border-transparent bg-[var(--background)] p-6 text-[var(--foreground)] transition-colors group-hover:border-[var(--lm-cyan-on-dark)] md:p-8">
         <Icon size={44} aria-hidden="true" />
         <span className="flex flex-col gap-1">
-          <span className="font-display text-3xl leading-[0.95] tracking-[-0.01em] md:text-4xl">
+          <span className="font-body text-2xl font-bold leading-tight md:text-3xl">
             {s.name}
           </span>
           <span className="font-body text-base opacity-70 md:text-lg">
@@ -109,7 +109,7 @@ export function UpcomingCard() {
           aria-label="Our social channels"
           className="mt-14 bg-[var(--lc-cream)]/[0.04] p-6 pb-10 md:mt-20 md:p-10 md:pb-14"
         >
-          <p className="font-body text-sm tracking-[0.2em] text-[var(--lc-mint)]">
+          <p className="font-body text-sm text-[var(--lc-mint)]">
             Follow along
           </p>
 

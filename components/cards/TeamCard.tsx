@@ -72,7 +72,7 @@ function TeamMarquee({
             </div>
 
             <div>
-              <p className="font-display font-bold">{person.name}</p>
+              <p className="font-body font-bold">{person.name}</p>
               <p className="font-body text-sm text-[var(--foreground)]/70">
                 {person.position}
               </p>

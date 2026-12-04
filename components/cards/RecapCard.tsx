@@ -157,7 +157,7 @@ function RecapVideo() {
 
   return (
     <div className="relative px-6 pb-20 md:px-16 md:pb-28">
-      <h3 className="font-display text-[clamp(2.5rem,5.5vw,4.5rem)] leading-[0.9] tracking-[-0.01em]">
+      <h3 className="font-title text-[clamp(2.25rem,4.5vw,4rem)] leading-[1.05] tracking-[-0.01em]">
         The weekend in review
       </h3>
 
@@ -174,7 +174,7 @@ function RecapVideo() {
         </Frame>
 
         <div className="flex flex-col md:items-start">
-          <span className="font-body text-sm tracking-[0.2em] text-[var(--lc-mint)]">
+          <span className="font-body text-sm text-[var(--lc-mint)]">
             Recap film
           </span>
           <p className="mt-3 font-display text-[clamp(2rem,4vw,3.5rem)] leading-[1.05] tracking-[-0.01em]">
@@ -215,7 +215,7 @@ function WinnerVideo({ w }: { w: Winner }) {
 function WinnerInfo({ w, large = false }: { w: Winner; large?: boolean }) {
   return (
     <div className="flex flex-col md:items-start">
-      <span className="font-body text-sm tracking-[0.2em] text-[var(--lc-mint)]">
+      <span className="font-body text-sm text-[var(--lc-mint)]">
         {w.place}
       </span>
       <p
@@ -235,7 +235,7 @@ function Winners() {
 
   return (
     <div className="relative border-t border-current/20 px-6 py-16 md:px-16 md:py-24">
-      <h3 className="font-display text-[clamp(2.5rem,5.5vw,4.5rem)] leading-[0.9] tracking-[-0.01em]">
+      <h3 className="font-title text-[clamp(2.25rem,4.5vw,4rem)] leading-[1.05] tracking-[-0.01em]">
         Winners
       </h3>
 
