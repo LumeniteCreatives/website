@@ -21,8 +21,8 @@ const SOCIALS: Social[] = [
   },
   {
     name: "TikTok",
-    handle: "@_limelightcreatives",
-    href: "https://www.tiktok.com/@_limelightcreatives",
+    handle: "@lumenitecreatives.sydney",
+    href: "https://www.tiktok.com/@lumenitecreatives.sydney",
     Icon: SiTiktok,
   },
   {

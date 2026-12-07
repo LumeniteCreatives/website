@@ -71,7 +71,7 @@ export function Footer() {
               <SiInstagram size={30} />
             </Link>
             <Link
-              href="https://www.tiktok.com/@_limelightcreatives"
+              href="https://www.tiktok.com/@lumenitecreatives.sydney"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="TikTok"
