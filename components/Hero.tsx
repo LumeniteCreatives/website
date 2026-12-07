@@ -286,12 +286,12 @@ export function Hero() {
               {/*<LimelightSquiggle className="pointer-events-none absolute left-0 top-full mt-2 h-auto w-full" />*/}
             </span>
           </h1>
-          <Divider className="mx-auto mt-5 w-48" />
 
           {/* sparkles hidden on mobile */}
           <SparkleBig className="pointer-events-none absolute hidden -bottom-12 -left-28 h-28 w-[4.5rem] md:block" />
           <SparkleSmall className="pointer-events-none absolute hidden -bottom-20 -left-16 h-16 w-16 md:block" />
         </div>
+        <Divider className="mx-auto mt-5 w-48" />
 
         <p className="mt-14 max-w-xl text-xl font-body">
           Lumenite Creatives runs free film-a-thons for high schoolers.
