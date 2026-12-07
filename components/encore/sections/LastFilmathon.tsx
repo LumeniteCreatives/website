@@ -1,7 +1,7 @@
-import Image from "next/image";
 import { LumeniteButton } from "@/components/brand/LumeniteButton";
 import { SectionHeading } from "@/components/brand/SectionHeading";
-import { YOUTUBE } from "@/components/encore/links";
+
+const RECAP_VIDEO = "https://www.youtube.com/embed/XTeTz2PGmDA";
 
 export function LastFilmathon() {
   return (
@@ -19,37 +19,16 @@ export function LastFilmathon() {
           <span className="text-[var(--lm-green)]">film-a-thon</span>
         </SectionHeading>
 
-        <a
-          href={YOUTUBE}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Play the Genesis recap video"
-          className="group relative flex aspect-video w-full items-center justify-center overflow-hidden rounded-2xl border-[6px] border-[var(--lm-cyan)]"
-        >
-          <Image
-            src="/assets/cards/genesis/Timeline 1_01_00_47_07.jpg"
-            alt=""
-            fill
-            sizes="(min-width: 1280px) 1200px, 95vw"
-            className="object-cover opacity-70 transition-opacity group-hover:opacity-90"
+        <div className="relative aspect-video w-full overflow-hidden rounded-2xl border-[6px] border-[var(--lm-cyan)]">
+          <iframe
+            src={RECAP_VIDEO}
+            title="Limelight Genesis recap: How 50 Teenagers Made Films in a Weekend"
+            loading="lazy"
+            allow="accelerometer; encrypted-media; picture-in-picture; fullscreen"
+            allowFullScreen
+            className="absolute inset-0 h-full w-full"
           />
-          <span className="relative flex flex-col items-center gap-4">
-            <span className="flex h-20 w-20 items-center justify-center rounded-full bg-[var(--lm-cyan)] text-[var(--lm-navy)] transition-transform group-hover:scale-110">
-              <svg
-                viewBox="0 0 24 24"
-                width="32"
-                height="32"
-                fill="currentColor"
-                aria-hidden="true"
-              >
-                <path d="M8 5.5v13l11-6.5z" />
-              </svg>
-            </span>
-            <span className="lm-subtitle px-6 text-center text-xl md:text-2xl">
-              Recap: How 50 Teenagers Made Films in a Weekend
-            </span>
-          </span>
-        </a>
+        </div>
 
         <div className="mt-6 flex justify-end">
           <LumeniteButton href="/#timeline" tone="dark" variant="tertiary">
