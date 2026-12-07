@@ -66,10 +66,18 @@ function Frame({
       className={`relative ${className}`}
       style={rotate ? { transform: `rotate(${rotate}deg)` } : undefined}
     >
-      <div className="absolute inset-0 overflow-hidden rounded-2xl border-[6px] border-[var(--lm-cyan-on-dark)] bg-[var(--background)]">
+      <div className="absolute inset-0 isolate overflow-hidden rounded-2xl border-[6px] border-[var(--lm-cyan-on-dark)] bg-[var(--background)]">
         {children}
       </div>
     </div>
+  );
+}
+
+function VideoFrame({ children }: { children: React.ReactNode }) {
+  return (
+      <div className="isolate overflow-hidden rounded-2xl border-[6px] border-[var(--lm-cyan-on-dark)] bg-black">
+        <div className="relative aspect-video w-full">{children}</div>
+      </div>
   );
 }
 
@@ -162,7 +170,7 @@ function RecapVideo() {
       </h3>
 
       <section className="mt-12 grid items-center gap-8 bg-[var(--lc-cream)]/[0.04] p-6 md:gap-12 md:p-10 lg:grid-cols-[1.6fr_1fr]">
-        <Frame className="aspect-video w-full">
+        <VideoFrame>
           <iframe
             src={RECAP_VIDEO}
             title="Limelight GENESIS recap video"
@@ -171,7 +179,7 @@ function RecapVideo() {
             allowFullScreen
             className="absolute inset-0 h-full w-full"
           />
-        </Frame>
+        </VideoFrame>
 
         <div className="flex flex-col md:items-start">
           <span className="font-body text-sm text-[var(--lc-mint)]">
@@ -195,7 +203,7 @@ function RecapVideo() {
 
 function WinnerVideo({ w }: { w: Winner }) {
   return (
-    <Frame className="aspect-video w-full">
+    <VideoFrame>
       {w.driveId ? (
         <iframe
           src={driveEmbed(w.driveId)}
@@ -208,7 +216,7 @@ function WinnerVideo({ w }: { w: Winner }) {
       ) : (
         <Placeholder label="video" />
       )}
-    </Frame>
+    </VideoFrame>
   );
 }
 

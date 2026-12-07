@@ -19,15 +19,17 @@ export function LastFilmathon() {
           <span className="text-[var(--lm-green)]">film-a-thon</span>
         </SectionHeading>
 
-        <div className="relative aspect-video w-full overflow-hidden rounded-2xl border-[6px] border-[var(--lm-cyan)]">
-          <iframe
-            src={RECAP_VIDEO}
-            title="Limelight Genesis recap: How 50 Teenagers Made Films in a Weekend"
-            loading="lazy"
-            allow="accelerometer; encrypted-media; picture-in-picture; fullscreen"
-            allowFullScreen
-            className="absolute inset-0 h-full w-full"
-          />
+        <div className="isolate overflow-hidden rounded-2xl border-[6px] border-[var(--lm-cyan)] bg-black">
+          <div className="relative aspect-video w-full">
+            <iframe
+              src={RECAP_VIDEO}
+              title="Limelight Genesis recap: How 50 Teenagers Made Films in a Weekend"
+              loading="lazy"
+              allow="accelerometer; encrypted-media; picture-in-picture; fullscreen"
+              allowFullScreen
+              className="absolute inset-0 h-full w-full"
+            />
+          </div>
         </div>
 
         <div className="mt-6 flex justify-end">
