@@ -2,8 +2,9 @@
 @import "../components/brand/lumenite.css";
 
 @theme {
-  --font-display: var(--font-display);
-  --font-body: var(--font-regular);
+  --font-display: var(--font-lumenite-subtitle), serif;
+  --font-title: var(--font-lumenite-title), var(--font-lumenite-subtitle), serif;
+  --font-body: var(--font-lumenite-body), system-ui, sans-serif;
 
   --animate-marquee: marquee 25s linear infinite;
   --animate-marquee-reverse: marquee-reverse 25s linear infinite;
@@ -41,22 +42,22 @@
 -------------------------------- */
 
 :root {
-  --background: #fffdf5;
-  --foreground: #202c44;
+  --background: var(--lm-white);
+  --foreground: var(--lm-navy-soft);
 
-  --surface: #f5f7ed;
-  --surface-hover: #e8eee0;
+  --surface: var(--lm-cream);
 
-  --accent: #9fc031;
-  --ontik-accent: #01995C;
-  --accent-foreground: #202c44;
+  --accent: var(--lm-green);
+  --ontik-accent: var(--lm-green);
+  --accent-foreground: var(--lm-navy-soft);
 
-  --cyan: #81d7d4;
-  --cyan-bright: #58c8d4;
-  --blue: #202c44;
-  --lime: #9fc031;
+  --cyan: var(--lm-teal);
+  --cyan-bright: var(--lm-cyan);
+  --blue: var(--lm-navy-soft);
+  --lime: var(--lm-green);
 
-  --border: rgba(32, 44, 68, 0.18);
+  /* --border: rgba(32, 44, 68, 0.18); */
+  --border: color-mix(in srgb, var(--lm-navy) 18%, transparent);
 }
 
 /* --------------------------------
@@ -64,21 +65,21 @@
 -------------------------------- */
 
 .dark {
-  --background: #202c44;
-  --foreground: #fffdf5;
+  --background: var(--lm-navy);
+  --foreground: var(--lm-white);
 
-  --surface: #26334d;
-  --surface-hover: #30405e;
+  --surface: var(--lm-navy-soft);
 
-  --accent: #9fc031;
-  --accent-foreground: #202c44;
+  --accent: var(--lm-green-on-dark);
+  --ontik-accent: var(--lm-green-on-dark);
+  --accent-foreground: var(--lm-navy);
 
-  --cyan: #81d7d4;
-  --cyan-bright: #58c8d4;
-  --blue: #202c44;
-  --lime: #9fc031;
+  --cyan: var(--lm-teal);
+  --cyan-bright: var(--lm-cyan-on-dark);
+  --blue: var(--lm-navy);
+  --lime: var(--lm-green-on-dark);
 
-  --border: rgba(255, 253, 245, 0.2);
+  --border: color-mix(in srgb, var(--lm-white) 20%, transparent);
 }
 
 /* --------------------------------
@@ -98,9 +99,9 @@
 
 .lc-grid-paper-tan {
   --g: 25px;
-  --g-line: rgba(32, 44, 68, 0.12);
+  --g-line: color-mix(in srgb, var(--lm-navy) 12%, transparent);
 
-  background-color: #f2ecd8;
+  background-color: var(--lm-cream);
   background-image:
     linear-gradient(to right, var(--g-line) 1px, transparent 1px),
     linear-gradient(to bottom, var(--g-line) 1px, transparent 1px);

@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import { lumeniteFonts } from "@/components/brand/fonts";
 
 export function LumeniteTheme({
   children,
@@ -9,6 +8,6 @@ export function LumeniteTheme({
   className?: string;
 }) {
   return (
-    <div className={`lumenite ${lumeniteFonts} ${className}`}>{children}</div>
+    <div className={`lumenite ${className}`}>{children}</div>
   );
 }

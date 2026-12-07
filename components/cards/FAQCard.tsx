@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import { Divider } from "@/components/brand/Divider";
 
 const faqs = [
   {
@@ -47,7 +48,7 @@ function QuestionsSquiggle(props: React.SVGProps<SVGSVGElement>) {
     >
       <path
         d="M6.93262 6.93274C9.92262 8.92274 13.9126 12.2527 17.9176 14.7577C21.6526 17.0938 25.9126 17.9327 30.0826 19.7577C34.6454 21.7546 38.9126 21.5927 43.9126 22.9277C49.4761 24.4132 54.9126 24.5927 67.3826 24.7677C73.9751 24.8603 79.8926 22.6127 85.4126 21.6027C92.0237 20.3931 95.9126 19.2727 101.578 17.2727C105.723 15.8092 111.893 15.9327 117.743 15.1027C126.182 13.9053 131.573 17.5927 137.403 18.9227C149.921 21.7785 152.913 26.5927 156.918 28.0927C161.183 29.6904 165.573 32.2527 170.913 33.9277C179.525 36.6292 193.893 33.6127 200.568 32.1077C214.227 29.0279 220.233 24.2727 226.743 22.1077C233.152 19.9763 241.233 18.9327 247.578 17.9377C255.519 16.6925 272.193 20.2327 289.708 28.7377C296.794 32.1787 302.913 34.5927 309.408 35.0977C315.936 35.6054 323.913 35.2727 331.233 32.7777C340.102 29.7547 343.913 27.2727 351.053 23.7877C370.254 14.4157 378.873 13.9527 390.228 12.7677C397.56 12.0025 406.213 14.9127 412.908 18.2527C423.181 23.378 432.553 27.2527 441.888 28.7627C459.027 31.5351 467.893 25.6127 473.908 22.6127C484.974 17.0934 493.573 12.2727 498.413 9.94274C505.208 6.67124 510.913 6.27274 518.238 6.09774C523.646 5.96853 530.233 8.91274 536.738 11.4227C546.28 15.1047 551.233 19.2527 557.573 24.2427C566.958 31.6296 575.233 34.5927 581.078 35.7627C596.122 38.7742 618.913 25.6127 627.898 22.4427C633.676 20.404 641.893 19.2727 646.918 17.2727C651.296 15.5299 660.873 15.9327 672.228 18.5877C679.033 20.1789 684.893 23.2527 692.408 26.7527C697.499 29.1238 701.913 32.2527 706.913 33.9277C712.216 35.7045 716.913 37.5927 721.748 37.6027C726.377 37.6123 731.233 31.6327 736.913 27.7777C742.516 23.9746 746.913 19.6127 750.918 17.1077C751.923 16.6027 752.913 16.2727 753.918 15.9377C754.923 15.6027 755.913 15.2727 756.933 14.9327"
-        stroke="#01995C"
+        stroke="var(--lm-green)"
         strokeWidth="10"
         strokeLinecap="square"
         strokeLinejoin="round"
@@ -93,10 +94,11 @@ export function FAQCard() {
         </span>
 
         <div>
-          <h2 className="relative inline-block font-display  text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.07em]">
+          <h2 className="relative inline-block font-title text-[clamp(3rem,6.5vw,6.5rem)] leading-[1.05] tracking-[-0.01em]">
             Questions?
-            <QuestionsSquiggle className="pointer-events-none absolute left-0 top-full mt-1 h-auto w-full text-[var(--ontik-accent)]" />
+            {/*<QuestionsSquiggle className="pointer-events-none absolute left-0 top-full mt-1 h-auto w-full text-[var(--ontik-accent)]" />*/}
           </h2>
+          <Divider className="mt-6 w-48" />
 
           <div className="mt-14 max-w-3xl divide-y divide-[var(--border)] border-y border-[var(--border)]">
             {faqs.map((faq, index) => {
@@ -158,9 +160,7 @@ export function FAQCard() {
       </div>
 
       <div className="absolute right-[3vw] top-1/2 z-20 hidden aspect-[4/3] w-[38vw] max-w-6xl -translate-y-1/2 rotate-[1.5deg] lg:block xl:right-[5vw] xl:w-[40vw]">
-        <div className="absolute inset-0 translate-x-3 translate-y-3 bg-[var(--ontik-accent)] md:translate-x-4 md:translate-y-4" />
-
-        <div className="absolute inset-0 overflow-hidden border-2 border-black bg-[var(--background)]">
+        <div className="absolute inset-0 overflow-hidden rounded-2xl border-[6px] border-[var(--lm-cyan)] bg-[var(--background)]">
           <Image
             src="/assets/cards/event.png"
             alt=""
@@ -170,7 +170,7 @@ export function FAQCard() {
           />
         </div>
 
-        <Sparkle className="pointer-events-none absolute -top-8 -left-6 h-14 w-10 rotate-[-10deg] text-[#1B2340] md:-top-12 md:-left-12 md:h-20 md:w-14" />
+        <Sparkle className="pointer-events-none absolute -top-8 -left-6 h-14 w-10 rotate-[-10deg] text-[var(--lm-navy)] md:-top-12 md:-left-12 md:h-20 md:w-14" />
         <Sparkle className="pointer-events-none absolute -bottom-9 -right-5 h-16 w-11 rotate-[10deg] text-[var(--ontik-accent)] md:-bottom-24 md:-right-16 md:h-24 md:w-16" />
       </div>
     </article>

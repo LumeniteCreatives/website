@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Divider } from "@/components/brand/Divider";
 
 function TeamSquiggle(props: React.SVGProps<SVGSVGElement>) {
   return (
@@ -10,7 +11,7 @@ function TeamSquiggle(props: React.SVGProps<SVGSVGElement>) {
     >
       <path
         d="M6.81836 6.81844C8.24643 7.63097 11.1149 10.0932 14.5004 12.86C16.9818 14.888 19.117 16.4579 21.5823 17.7906C24.0671 19.1338 27.5254 19.5357 33.8778 19.8465C38.4258 20.0691 43.3203 19.9542 48.1432 18.52C50.9033 17.6992 58.0566 14.8452 67.2836 10.9488C74.7444 7.79822 81.0657 7.02773 87.7321 6.30754C97.6468 5.23642 102.204 7.2247 107.34 8.4558C110.829 9.29201 114.527 10.918 117.503 12.2507C120.479 13.5833 124.166 16.0393 127.352 18.3015C129.676 19.9522 134.003 21.9855 139.349 24.9679C142.388 26.6635 146.732 26.9222 151.25 27.03C154.783 27.1142 169.397 23.2659 179.156 20.4682C186.211 18.446 195.57 14.4143 199.162 12.9801C204.383 10.8951 210.934 8.06185 217.006 7.63712C223.144 7.20782 230.41 9.88387 241.41 12.7585C245.807 13.9076 248.101 15.6331 250.566 16.7657C254.283 18.4734 258.565 20.976 261.233 22.3025C264.818 24.0844 269.214 25.8881 274.973 27.5378C278.948 28.6767 284.393 28.3626 288.216 27.8517C292.834 27.2345 299.794 24.6816 304.113 23.3397C308.054 22.1148 311.699 20.3728 315.195 19.0309C318.684 17.6919 322.373 16.4702 326.272 15.3376C332.027 13.6661 345.086 12.3584 353.039 12.6661C362.624 13.0371 367.923 12.1491 371.515 12.5615C379.517 13.4803 390.674 19.5233 395.623 21.7886C401.968 24.6928 409.35 27.1192 415.317 27.8486C420.035 28.4252 425.772 27.5501 431.731 25.3957C435.412 24.0646 437.689 21.6039 440.358 19.4464C441.18 18.7293 442.195 17.7136 443.023 16.9873C443.851 16.2609 444.461 15.8547 445.088 15.4361"
-        stroke="#01995C"
+        stroke="var(--lm-green)"
         strokeWidth="10"
         strokeLinecap="square"
         strokeLinejoin="round"
@@ -59,7 +60,7 @@ function TeamMarquee({
           >
             <div className="relative aspect-[3/4] w-full">
               <div className="absolute inset-0 translate-x-0 translate-y-0 bg-[var(--ontik-accent)] transition-transform duration-150 group-hover:translate-x-2 group-hover:translate-y-2" />
-              <div className="absolute inset-0 overflow-hidden border-2 border-black bg-[var(--surface)]">
+              <div className="absolute inset-0 overflow-hidden border-2 border-[var(--lm-navy)] bg-[var(--surface)]">
                 <Image
                   src={person.image}
                   alt={person.name}
@@ -71,7 +72,7 @@ function TeamMarquee({
             </div>
 
             <div>
-              <p className="font-display font-bold">{person.name}</p>
+              <p className="font-body font-bold">{person.name}</p>
               <p className="font-body text-sm text-[var(--foreground)]/70">
                 {person.position}
               </p>
@@ -124,14 +125,15 @@ export function TeamCard() {
         </span>
 
         <div>
-          <h2 className="relative inline-block font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.07em]">
+          <h2 className="relative inline-block font-title text-[clamp(3rem,6.5vw,6.5rem)] leading-[1.05] tracking-[-0.01em]">
             The
             <br />
-            <span className="relative inline-block font-bold text-[var(--ontik-accent)]">
+            <span className="relative inline-block text-[var(--ontik-accent)]">
               team.
-              <TeamSquiggle className="pointer-events-none absolute left-0 top-full mt-1 h-auto w-full" />
+              {/*<TeamSquiggle className="pointer-events-none absolute left-0 top-full mt-1 h-auto w-full" />*/}
             </span>
           </h2>
+          <Divider className="mt-6 w-48" />
 
           <div className="relative mt-24">
             <Sparkle className="pointer-events-none absolute -top-10 right-4 h-14 w-10 rotate-[-16deg] text-[var(--foreground)] md:-top-20 md:right-34 md:h-16 md:w-12" />

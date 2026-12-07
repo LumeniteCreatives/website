@@ -50,14 +50,10 @@ function SocialLink({ s }: { s: Social }) {
       aria-label={`${s.name}, ${s.handle} (opens in a new tab)`}
       className="group relative block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-8 focus-visible:outline-[var(--lc-mint)]"
     >
-      <span
-        aria-hidden="true"
-        className="absolute inset-0 translate-x-3 translate-y-3 bg-[var(--lc-accent)] md:translate-x-4 md:translate-y-4"
-      />
-      <span className="relative flex min-h-[12rem] flex-col justify-between gap-8 border-2 border-black bg-[var(--background)] p-6 text-[var(--foreground)] transition-transform duration-200 group-hover:translate-x-2 group-hover:translate-y-2 motion-reduce:transition-none md:p-8">
+      <span className="relative flex min-h-[12rem] flex-col justify-between gap-8 rounded-xl border-2 border-transparent bg-[var(--background)] p-6 text-[var(--foreground)] transition-colors group-hover:border-[var(--lm-cyan-on-dark)] md:p-8">
         <Icon size={44} aria-hidden="true" />
         <span className="flex flex-col gap-1">
-          <span className="font-display text-3xl leading-[0.95] tracking-[-0.03em] md:text-4xl">
+          <span className="font-body text-2xl font-bold leading-tight md:text-3xl">
             {s.name}
           </span>
           <span className="font-body text-base opacity-70 md:text-lg">
@@ -80,21 +76,21 @@ export function UpcomingCard() {
       style={
         {
           "--lc-cream": "var(--background)",
-          "--lc-green": "#01995C",
-          "--lc-accent": "var(--ontik-accent, #01995C)",
-          "--lc-green-bright": "#3FBF86",
-          "--lc-mint": "#81D7D4",
-          "--lc-lime": "#AAC94F",
+          "--lc-green": "var(--lm-green)",
+          "--lc-accent": "var(--lm-green-on-dark)",
+          "--lc-green-bright": "var(--lm-green-on-dark)",
+          "--lc-mint": "var(--lm-teal)",
+          "--lc-lime": "var(--lm-green-on-dark)",
         } as React.CSSProperties
       }
     >
-      <div className="relative flex flex-col px-6 py-12 md:px-16 md:py-16 lg:pb-24">
-        <div className="mb-6 font-body text-sm uppercase tracking-[0.15em] md:mb-16 lg:mb-28">
+      <div className="relative flex flex-col px-6 pb-12 pt-28 md:px-16 md:pb-16 md:pt-36 lg:pb-24">
+        <div className="mb-6 font-body text-sm uppercase tracking-[0.15em] md:mb-10">
           Up next
         </div>
 
-        <h2 className="font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.07em]">
-          <span className="font-bold">Lumenite Encore,</span>
+        <h2 className="font-title text-[clamp(3rem,6.5vw,6.5rem)] leading-[1.05] tracking-[-0.01em]">
+          <span>Lumenite Encore,</span>
           <br />
           <span>6&ndash;7 Feb 2027.</span>
         </h2>
@@ -113,7 +109,7 @@ export function UpcomingCard() {
           aria-label="Our social channels"
           className="mt-14 bg-[var(--lc-cream)]/[0.04] p-6 pb-10 md:mt-20 md:p-10 md:pb-14"
         >
-          <p className="font-body text-sm tracking-[0.2em] text-[var(--lc-mint)]">
+          <p className="font-body text-sm text-[var(--lc-mint)]">
             Follow along
           </p>
 

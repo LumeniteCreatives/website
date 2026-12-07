@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 
-import { Button } from "@/components/Button";
+import { LumeniteButton } from "@/components/brand/LumeniteButton";
 import { scrollToCard } from "@/lib/scrollToCard";
 
 const links = [
@@ -86,13 +86,13 @@ export default function Navbar() {
                   <button
                     type="button"
                     onClick={() => handleNavClick(id)}
-                    className="px-3 py-2 font-display text-sm font-bold tracking-[0.12em] transition-opacity hover:opacity-50"
+                    className="px-3 py-2 font-body text-sm font-bold tracking-[0.12em] transition-opacity hover:opacity-50"
                   >
                     {link.label}
                   </button>
 
                   {index < links.length - 1 && (
-                    <span aria-hidden="true" className="font-display text-sm">
+                    <span aria-hidden="true" className="font-body text-sm">
                       /
                     </span>
                   )}
@@ -102,12 +102,12 @@ export default function Navbar() {
           </div>
         )}
 
-        {/* <Button href="#apply" variant="secondary">
+        {/* <LumeniteButton href="#apply" variant="secondary">
           JOIN THE TEAM {">"}
-        </Button> */}
-        <Button href="/encore" variant="secondary">
+        </LumeniteButton> */}
+        <LumeniteButton href="/encore" variant="secondary">
           REGISTER FOR ENCORE {">"}
-        </Button>
+        </LumeniteButton>
       </nav>
     </header>
   );

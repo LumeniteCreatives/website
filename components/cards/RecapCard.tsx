@@ -66,11 +66,7 @@ function Frame({
       className={`relative ${className}`}
       style={rotate ? { transform: `rotate(${rotate}deg)` } : undefined}
     >
-      <div
-        aria-hidden="true"
-        className="absolute inset-0 translate-x-3 translate-y-3 bg-[var(--lc-accent)] md:translate-x-4 md:translate-y-4"
-      />
-      <div className="absolute inset-0 overflow-hidden border-2 border-black bg-[var(--background)]">
+      <div className="absolute inset-0 overflow-hidden rounded-2xl border-[6px] border-[var(--lm-cyan-on-dark)] bg-[var(--background)]">
         {children}
       </div>
     </div>
@@ -161,7 +157,7 @@ function RecapVideo() {
 
   return (
     <div className="relative px-6 pb-20 md:px-16 md:pb-28">
-      <h3 className="font-display text-[clamp(2.5rem,5.5vw,4.5rem)] leading-[0.9] tracking-[-0.04em]">
+      <h3 className="font-title text-[clamp(2.25rem,4.5vw,4rem)] leading-[1.05] tracking-[-0.01em]">
         The weekend in review
       </h3>
 
@@ -178,10 +174,10 @@ function RecapVideo() {
         </Frame>
 
         <div className="flex flex-col md:items-start">
-          <span className="font-body text-sm tracking-[0.2em] text-[var(--lc-mint)]">
+          <span className="font-body text-sm text-[var(--lc-mint)]">
             Recap film
           </span>
-          <p className="mt-3 font-display text-[clamp(2rem,4vw,3.5rem)] leading-[1.05] tracking-[-0.02em]">
+          <p className="mt-3 font-display text-[clamp(2rem,4vw,3.5rem)] leading-[1.05] tracking-[-0.01em]">
             How 50 Teenagers Made Films in a Weekend
           </p>
           <p className="mt-4 max-w-sm font-body text-base opacity-80 md:text-lg">
@@ -219,11 +215,11 @@ function WinnerVideo({ w }: { w: Winner }) {
 function WinnerInfo({ w, large = false }: { w: Winner; large?: boolean }) {
   return (
     <div className="flex flex-col md:items-start">
-      <span className="font-body text-sm tracking-[0.2em] text-[var(--lc-mint)]">
+      <span className="font-body text-sm text-[var(--lc-mint)]">
         {w.place}
       </span>
       <p
-        className={`mt-3 font-display leading-[1.05] tracking-[-0.02em] ${
+        className={`mt-3 font-display leading-[1.05] tracking-[-0.01em] ${
           large ? "text-[clamp(2rem,4vw,3.5rem)]" : "text-3xl md:text-4xl"
         }`}
       >
@@ -239,7 +235,7 @@ function Winners() {
 
   return (
     <div className="relative border-t border-current/20 px-6 py-16 md:px-16 md:py-24">
-      <h3 className="font-display text-[clamp(2.5rem,5.5vw,4.5rem)] leading-[0.9] tracking-[-0.04em]">
+      <h3 className="font-title text-[clamp(2.25rem,4.5vw,4rem)] leading-[1.05] tracking-[-0.01em]">
         Winners
       </h3>
 
@@ -282,11 +278,11 @@ export function TimelineCard() {
       style={
         {
           "--lc-cream": "var(--background)",
-          "--lc-green": "#01995C",
-          "--lc-accent": "var(--ontik-accent, #01995C)",
-          "--lc-green-bright": "#3FBF86",
-          "--lc-mint": "#81D7D4",
-          "--lc-lime": "#AAC94F",
+          "--lc-green": "var(--lm-green)",
+          "--lc-accent": "var(--lm-green-on-dark)",
+          "--lc-green-bright": "var(--lm-green-on-dark)",
+          "--lc-mint": "var(--lm-teal)",
+          "--lc-lime": "var(--lm-green-on-dark)",
         } as React.CSSProperties
       }
     >
@@ -317,8 +313,8 @@ export function TimelineCard() {
           </div>
 
           <div>
-            <h2 className="font-display text-[clamp(4rem,9vw,9rem)] leading-[0.82] tracking-[-0.07em]">
-              <span className="font-bold">Limelight GENESIS</span>
+            <h2 className="font-title text-[clamp(3rem,6.5vw,6.5rem)] leading-[1.05] tracking-[-0.01em]">
+              <span>Limelight GENESIS</span>
               <br />
               <span>Our first film-a-thon</span>
             </h2>
@@ -339,7 +335,7 @@ export function TimelineCard() {
                   <dt className="mt-2 font-body text-base text-[var(--lc-mint)] md:text-lg">
                     {label}
                   </dt>
-                  <dd className="font-display text-[clamp(3.5rem,7vw,6rem)] leading-none tracking-[-0.05em]">
+                  <dd className="font-display text-[clamp(3.5rem,7vw,6rem)] leading-none tracking-[-0.01em]">
                     {value}
                   </dd>
                 </div>

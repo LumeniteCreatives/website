@@ -31,7 +31,7 @@ function slugify(text: string): string {
 // so content authors never need to think about styling.
 const markdownComponents: Components = {
   h3: ({ children }) => (
-    <h3 className="mt-10 font-display text-2xl tracking-[-0.03em] first:mt-0">
+    <h3 className="mt-10 font-display text-2xl tracking-[-0.01em] first:mt-0">
       {children}
     </h3>
   ),
@@ -85,7 +85,7 @@ export function LegalPage({
       {/* Hero */}
       <header className="border-b-2 border-black px-6 pb-16 pt-28 md:px-16 md:pb-24 md:pt-40">
         <div className="mx-auto w-full max-w-6xl">
-          <h1 className="font-display text-[clamp(4rem,11vw,11rem)] leading-[0.8] tracking-[-0.07em]">
+          <h1 className="font-title text-[clamp(3rem,8vw,7rem)] leading-[0.95] tracking-[-0.01em]">
             {title}
           </h1>
 
@@ -121,7 +121,7 @@ export function LegalPage({
               className="border-b border-black/20 py-12 first:pt-0 md:py-16 scroll-mt-24"
             >
               <div className="grid gap-8 md:grid-cols-[minmax(280px,1fr)_minmax(0,2fr)]">
-                <h2 className="font-display text-4xl leading-none tracking-[-0.04em] md:text-5xl">
+                <h2 className="font-title text-3xl leading-tight tracking-[-0.01em] md:text-4xl">
                   {section.title}
                 </h2>
 
