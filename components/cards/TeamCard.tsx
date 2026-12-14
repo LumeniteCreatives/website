@@ -103,18 +103,29 @@ function TeamMarquee({
 
 export function TeamCard() {
   const team = [
-    { name: "Amisha Joshi", position: "Marketing", image: "/team/headshots/Amisha.webp" },
+    { name: "Aaron Mahbub", position: "Logistics", image: "/team/headshots/Aaron.webp" },
+    { name: "Anika Smith", position: "Design", image: "/team/headshots/Anika.webp" },
     { name: "Anya Shukla", position: "Event Management", image: "/team/headshots/Anya.webp" },
     { name: "Arda Redjeb", position: "Logistics", image: "/team/headshots/Arda.webp" },
     { name: "Dev Damani", position: "Sponsorship Outreach", image: "/team/headshots/Dev.webp" },
+    { name: "Dishita Verma", position: "Design", image: "/team/headshots/Dishita.webp" },
+    { name: "Fay Yu", position: "Event Management", image: "/team/headshots/Fay.webp" },
+    { name: "Hammad Khawaja", position: "Sponsorship Outreach", image: "/team/headshots/Hammad.webp" },
     { name: "Hayley Moon", position: "Sponsorship Outreach", image: "/team/headshots/Hayley.webp" },
+    { name: "Ishaani Gosh", position: "Event Management", image: "/team/headshots/Ishaani.webp" },
+    { name: "Jason Ho", position: "Marketing", image: "/team/headshots/Jason.webp" },
     { name: "Joshua Yu", position: "Sponsorship Outreach", image: "/team/headshots/Joshua.webp" },
-    { name: "Justin Kresnadi", position: "Logistics", image: "/team/headshots/Justin.webp" },
+    { name: "Justin Kresnadi", position: "Software", image: "/team/headshots/Justin.webp" },
     { name: "Meher Talwar", position: "Logistics", image: "/team/headshots/Meher.webp" },
-    { name: "Olivia Li", position: "Event Management", image: "/team/headshots/Olivia Li.webp" },
+    // Nabhanyu said to shorten it to M. as it wrapped onto another line
+    { name: "Nabhanyu M.", position: "Sponsorship Outreach", image: "/team/headshots/Nabhanyu.webp" },
     { name: "Ontik Reza", position: "Founder", image: "/team/headshots/Ontik.webp" },
-    { name: "Riham Ahmad", position: "Event Management", image: "/team/headshots/Riham.webp" },
-    { name: "Theo Lagman", position: "Marketing", image: "/team/headshots/Theo.webp" },
+    { name: "Prasansha Shrestha", position: "Sponsorship Outreach", image: "/team/headshots/Prasansha.webp" },
+    // todo: headshot for ryan (me)
+    // { name: "Ryan Bajimaya", position: "Software", image: "/team/headshots/Ryan.webp" },
+    { name: "Sruthi Srinivasan", position: "Logistics", image: "/team/headshots/Sruthi.webp" },
+    { name: "Theo Lagman", position: "Event Management", image: "/team/headshots/Theo.webp" },
+    { name: "Tristan Fernando", position: "Marketing", image: "/team/headshots/Tristan.webp" },
   ];
 
   return (
