@@ -112,7 +112,7 @@ export function TeamCard() {
     { name: "Fay Yu", position: "Event Management", image: "/team/headshots/Fay.webp" },
     { name: "Hammad Khawaja", position: "Sponsorship Outreach", image: "/team/headshots/Hammad.webp" },
     { name: "Hayley Moon", position: "Sponsorship Outreach", image: "/team/headshots/Hayley.webp" },
-    { name: "Ishaani Gosh", position: "Event Management", image: "/team/headshots/Ishaani.webp" },
+    { name: "Ishaani Ghosh", position: "Event Management", image: "/team/headshots/Ishaani.webp" },
     { name: "Jason Ho", position: "Marketing", image: "/team/headshots/Jason.webp" },
     { name: "Joshua Yu", position: "Sponsorship Outreach", image: "/team/headshots/Joshua.webp" },
     { name: "Justin Kresnadi", position: "Software", image: "/team/headshots/Justin.webp" },
