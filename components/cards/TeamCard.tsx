@@ -50,7 +50,7 @@ function TeamMarquee({
       <div
         className="flex w-max gap-6"
         style={{
-          animation: "marquee-team 40s linear infinite",
+          animation: "marquee-team 70s linear infinite",
         }}
       >
         {track.map((person, i) => (
